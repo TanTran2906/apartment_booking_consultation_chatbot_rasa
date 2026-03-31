@@ -1,0 +1,126 @@
+version: "3.1"
+
+stories:
+  # 1. User greets and inquires about available cabins
+  - story: User greets and asks about cabins
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 2. User asks for information about payment methods
+  - story: User asks for payment methods
+    steps:
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 3. User wants to book a cabin and needs assistance with services
+  - story: User books a cabin and asks for additional services
+    steps:
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: search_service
+        entities:
+          - service: "meals"
+      - action: action_search_service
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 4. User checks booking status and makes a complaint
+  - story: User checks booking status and makes a complaint
+    steps:
+      - intent: view_booking_status
+        entities:
+          - status: "pending"
+      - action: action_view_booking_status
+      - intent: make_complaint
+        entities:
+          - issue: "service issue"
+      - action: action_handle_complaint
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 5. User asks for hotel policies on cancellation and pets
+  - story: User asks about cancellation and pet policies
+    steps:
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "cancellation"
+      - action: action_explain_hotel_policy
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "pets"
+      - action: action_explain_hotel_policy
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 6. User makes a complaint about service and inquires about hotel facilities
+  - story: User makes a complaint and asks about hotel facilities
+    steps:
+      - intent: make_complaint
+        entities:
+          - issue: "service issue"
+      - action: action_handle_complaint
+      - intent: ask_hotel_facilities
+      - action: action_list_hotel_facilities
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 7. User makes a group booking and inquires about special arrangements
+  - story: User books for a group and asks for special arrangements
+    steps:
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: search_service
+        entities:
+          - service: "conference room"
+      - action: action_search_service
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 8. User asks about check-in time and asks for meal services
+  - story: User asks about check-in time and requests meal services
+    steps:
+      - intent: ask_checkin_checkout_time
+      - action: utter_checkin_checkout_times
+      - intent: search_service
+        entities:
+          - service: "meals"
+      - action: action_search_service
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 9. User reviews a service after booking and leaves feedback
+  - story: User reviews service after booking and leaves feedback
+    steps:
+      - intent: view_booking_status
+        entities:
+          - status: "completed"
+      - action: action_view_booking_status
+      - intent: view_reviews
+        entities:
+          - place: "hotel"
+      - action: action_view_reviews
+      - intent: make_complaint
+        entities:
+          - issue: "feedback"
+      - action: action_handle_complaint
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # 10. User inquires about refund policies after cancellation
+  - story: User asks about refund policies after cancellation
+    steps:
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "refund"
+      - action: action_explain_hotel_policy
+      - intent: goodbye
+      - action: utter_goodbye

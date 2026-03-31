@@ -1,0 +1,349 @@
+# The config recipe.
+# https://rasa.com/docs/rasa/model-configuration/
+recipe: default.v1
+
+# The assistant project unique identifier
+# This default value must be replaced with a unique assistant name within your deployment
+assistant_id: 20241008-165351-weary-chest
+
+# Configuration for Rasa NLU.
+# https://rasa.com/docs/rasa/nlu/components/
+language: en
+
+#pipeline:
+#  # 1. Xử lý text đầu vào
+#  - name: WhitespaceTokenizer
+#
+#  # 2. Trích xuất features
+#  - name: RegexFeaturizer
+#  - name: LexicalSyntacticFeaturizer
+#
+#  #  # Thêm Dense Featurizer - giải quyết lỗi
+#  #  - name: DenseFeaturizer
+#  #    model_name: "bert"
+#  #    model_weights: "neuralmind/bert-base-portuguese-cased"
+#
+#  - name: CountVectorsFeaturizer
+#    analyzer: word
+#    min_ngram: 1
+#    max_ngram: 2  # Giảm số lượng ngram để tối ưu hiệu năng
+#
+#    # 3. Intent classification và entity extraction
+#  - name: DIETClassifier
+#    epochs: 30  # Tăng số epochs để model học tốt hơn
+#    tensorboard_log_directory: "./tensorboard/model_2"
+#    tensorboard_log_level: "epoch"
+#    constrain_similarities: true
+#    entity_recognition: true
+#    intent_classification: true
+#
+#    # 4. Entity processing
+#  - name: EntitySynonymMapper
+#
+#    # 5. Response selection và fallback
+#  - name: ResponseSelector
+#    epochs: 30  # Tăng số epochs
+#    constrain_similarities: true
+#  - name: FallbackClassifier
+#    threshold: 0.3
+#    fallback_action_name: "action_default_fallback"
+#    ambiguity_threshold: 0.01
+
+#  #Tạo feature dạng dense (giải quyết vấn đề cho SVM)
+#  - name: DIETClassifier
+#    epochs: 50
+#
+#  #   3. Intent classification bằng SVM
+#  - name: SklearnIntentClassifier
+#    C: 1.0  # Điều chỉnh tham số C để tối ưu SVM
+#    kernel: linear  # Sử dụng kernel tuyến tính
+#    max_cross_validation_folds: 5  # Sử dụng cross-validation để cải thiện hiệu năng
+#
+#  # 4. Entity extraction
+#  - name: CRFEntityExtractor  # Thay thế RegexEntityExtractor để có kết quả chính xác hơn
+#  - name: EntitySynonymMapper
+#
+#  # 5. Xử lý fallback và response
+#  - name: ResponseSelector
+#    epochs: 50
+#    constrain_similarities: true
+#
+#  - name: FallbackClassifier
+#    threshold: 0.4  # Điều chỉnh ngưỡng cao hơn để giảm false positives
+#    ambiguity_threshold: 0.01  # Giảm ngưỡng mơ hồ
+pipeline:
+  - name: "SpacyNLP"
+    model: en_core_web_md
+  - name: "SpacyTokenizer"
+  - name: "SpacyFeaturizer"
+    pooling: "mean"
+  - name: "RegexFeaturizer"
+  - name: "LexicalSyntacticFeaturizer"
+  - name: "CountVectorsFeaturizer"
+  - name: "CountVectorsFeaturizer"
+    analyzer: "char_wb"
+    min_ngram: 1
+    max_ngram: 2
+  - name: "CRFEntityExtractor"
+  - name: "SklearnIntentClassifier"
+    C: [ 1, 2, 5, 10, 20, 100 ]
+    kernel: "linear"
+  - name: FallbackClassifier
+    threshold: 0.4  # Điều chỉnh ngưỡng cao hơn để giảm false positives
+#    ambiguity_threshold: 0.01  # Giảm ngưỡng mơ hồ
+policies:
+  # Thêm các policies khác để xử lý đối thoại tốt hơn
+  - name: MemoizationPolicy
+    max_history: 5
+  - name: TEDPolicy
+    max_history: 5
+    epochs: 30
+  - name: RulePolicy
+    core_fallback_threshold: 0.3
+    core_fallback_action_name: "action_default_fallback"
+    enable_fallback_prediction: true
+
+
+
+
+
+  #pipeline:
+  #  # 1. Xử lý cơ bản
+  #  #  - name: "WhitespaceTokenizer"  # Tokenization cơ bản
+  #
+  #  #  - name: "custom_components.spell_checker.SpellCheckerCustomComponent"  # Custom component sửa lỗi chính tả
+  #  #    dictionary: "en_US"
+  #  #    confidence_threshold: 0.8
+  #
+  #  #  - name: "custom_components.contractions.ContractionExpander"  # Xử lý rút gọn từ
+  #  #    contraction_mapping: "english_contractions.json"
+  #
+  #  # 2. SpaCy Pipeline cho xử lý ngôn ngữ nâng cao
+  #  - name: "SpacyNLP"
+  #    model: "en_core_web_lg"  # Sử dụng model lớn cho độ chính xác cao
+  #    case_sensitive: false
+  #
+  #  - name: "SpacyTokenizer" # Tokenization nâng cao
+  #    token_pattern: (?u)\b\w+\b
+  #
+  #  - name: "SpacyFeaturizer"
+  #    pooling: mean
+  #
+  #  # 3. Xử lý từ dừng và features
+  #  #  - name: "custom_components.stopwords.CustomStopWordsRemover"
+  #  #    stop_words_file: "custom_stopwords.txt"
+  #  #    case_sensitive: false
+  #
+  #  - name: "LexicalSyntacticFeaturizer"
+  #    features: [ [ "low", "title", "upper" ], [ "BOS", "EOS", "low", "upper", "title", "digit" ], [ "low", "title", "upper" ] ]
+  #
+  #  # 4. Feature Extraction
+  #  - name: "CountVectorsFeaturizer"
+  #    analyzer: "word"
+  #    min_ngram: 1
+  #    max_ngram: 3
+  #    max_features: 10000
+  #    min_df: 2
+  #    max_df: 0.95
+  #
+  #  - name: "RegexFeaturizer"  # Added to resolve regex issue
+  #  - name: "EntitySynonymMapper"  # Added to resolve synonym mapping issue
+  #
+  #  - name: "LanguageModelFeaturizer"
+  #    model_name: "bert"
+  #    model_weights: "bert-base-uncased"
+  #    cache_dir: "./cache"
+  #    max_seq_length: 128
+  #    pooling_operation: "mean"
+  #
+  #
+  #
+  #  # 5. Intent Classification & Entity Recognition
+  #  - name: "DIETClassifier"
+  #    epochs: 100
+  #    entity_recognition: true
+  #    intent_classification: true
+  #    learning_rate: 0.001
+  #    batch_size: 64
+  #    validation_split: 0.2
+  #    dropout_rate: 0.2
+  #    evaluate_on_number_of_examples: 1000
+  #    evaluate_every_number_of_epochs: 10
+  #    checkpoint_model: true
+  #
+  #  # 6. Response Selection & Fallback
+  #  - name: "ResponseSelector"
+  #    epochs: 100
+  #    batch_size: 64
+  #    learning_rate: 0.001
+  #    embedding_dimension: 256
+  #    hidden_layers_sizes: [ 256, 128 ]
+  #    number_of_negative_examples: 20
+  #    maximize_mean_softmax: true
+  #  - name: "FallbackClassifier"
+  #    threshold: 0.4
+  #    ambiguity_threshold: 0.1
+  #
+  #policies:
+  #  - name: "MemoizationPolicy"
+  #    priority: 3
+  #    max_history: 5
+  #    cache_size: 1000
+  #  - name: "AugmentedMemoizationPolicy"
+  #    priority: 4
+  #    max_history: 5
+  #    cache_size: 1000
+  #  - name: "RulePolicy"
+  #    core_fallback_threshold: 0.3
+  #    core_fallback_action_name: "utter_default"
+  #    enable_fallback_prediction: true
+  #  - name: "TEDPolicy"
+  #    max_history: 5
+  #    epochs: 100
+  #    batch_size: 64
+  #    learning_rate: 0.001
+  #    hidden_layers_sizes: [ 256, 128 ]
+  #    embedding_dimension: 128
+  #    checkpoint_model: true
+  #    evaluate_on_number_of_examples: 1000
+  #  - name: "UnexpecTEDIntentPolicy"
+  #    max_history: 5
+  #    epochs: 50
+  #    threshold: 0.3
+
+  #  - name: "FallbackPolicy"
+  #    nlu_threshold: 0.6
+  #    ambiguity_threshold: 0.1
+  #    #    core_fallback_action_name: "action_default_fallback"
+  #    core_fallback_action_name: "utter_default"
+
+
+  # Cấu hình cache và logging
+  #cache_dir: "./cache"
+  #log_level: "INFO"
+  #log_file: "bot.log"
+  #
+  ## Performance tuning
+  #training:
+  #  cache_strategy: "all"  # Cache all training data
+  #  num_threads: 4  # Số luồng xử lý parallel
+  #  random_seed: 42  # Đảm bảo kết quả reproducible
+
+
+  #Thay bằng SVM
+  #language: "en"
+  #
+  #pipeline:
+  #  # 1. Xử lý cơ bản (giữ nguyên)
+  #  - name: "WhitespaceTokenizer"
+  #
+  #  - name: "SpellCheckerCustomComponent"
+  #    dictionary: "en_US"
+  #    confidence_threshold: 0.8
+  #
+  #  - name: "ContractionExpander"
+  #    contraction_mapping: "english_contractions.json"
+  #
+  #  # 2. Feature Extraction cho SVM
+  #  - name: "CustomStopWordsRemover"
+  #    stop_words_file: "custom_stopwords.txt"
+  #    case_sensitive: false
+  #
+  #  - name: "LexicalSyntacticFeaturizer"
+  #    features: [
+  #      ["low", "title", "upper"],
+  #      ["BOS", "EOS", "low", "upper", "title", "digit"],
+  #      ["low", "title", "upper"]
+  #    ]
+  #
+  #  # Thêm TF-IDF Vectorizer - quan trọng cho SVM
+  #  - name: "CountVectorsFeaturizer"
+  #    analyzer: "word"
+  #    min_ngram: 1
+  #    max_ngram: 3
+  #    max_features: 10000
+  #    min_df: 2
+  #    max_df: 0.95
+  #    use_tf_idf: true  # Bật TF-IDF
+  #    tf_idf_params:
+  #      sublinear_tf: true
+  #      norm: 'l2'
+  #
+  #  # 3. SVM Classifier thay thế DIET
+  #  - name: "custom_components.svm_classifier.SVMIntentClassifier"
+  #    C: [1, 2, 5, 10, 20, 100]  # Grid search parameters
+  #    kernels: ["linear", "rbf"]
+  #    max_cross_validation_folds: 5
+  #    scoring_metric: "f1_weighted"
+  #    gamma: ["scale"]
+  #    class_weight: "balanced"
+  #
+  #  # Thêm Entity Extractor riêng vì SVM không hỗ trợ NER
+  #  - name: "CRFEntityExtractor"
+  #    features: [
+  #      ["low", "title", "upper"],
+  #      ["bias", "low", "prefix5", "prefix2", "suffix5", "suffix3", "suffix2", "upper", "title", "digit", "pattern"],
+  #      ["low", "title", "upper"]
+  #    ]
+  #    BILOU_flag: true
+  #    max_iterations: 100
+  #    L1_c: 0.1
+  #    L2_c: 0.1
+  #
+  #  # 4. Response Selection & Fallback (giữ nguyên)
+  #  - name: "ResponseSelector"
+  #    epochs: 100
+  #    batch_size: 64
+  #    learning_rate: 0.001
+  #    embedding_dimension: 256
+  #    hidden_layers_sizes: [256, 128]
+  #    number_of_negative_examples: 20
+  #    maximize_mean_softmax: true
+  #
+  #  - name: "FallbackClassifier"
+  #    threshold: 0.4
+  #    ambiguity_threshold: 0.1
+  #
+  #policies:
+  #  - name: "MemoizationPolicy"
+  #    max_history: 5
+  #    cache_size: 1000
+  #
+  #  - name: "AugmentedMemoizationPolicy"
+  #    max_history: 5
+  #    cache_size: 1000
+  #
+  #  - name: "RulePolicy"
+  #    core_fallback_threshold: 0.3
+  #    core_fallback_action_name: "action_default_fallback"
+  #    enable_fallback_prediction: true
+  #
+  #  # Thay đổi TEDPolicy thành SklearnPolicy để phù hợp với SVM
+  #  - name: "SklearnPolicy"
+  #    max_history: 5
+  #    C: [1, 2, 5, 10, 20, 100]
+  #    kernels: ["linear", "rbf"]
+  #    max_cross_validation_folds: 5
+  #
+  #  - name: "FallbackPolicy"
+  #    nlu_threshold: 0.4
+  #    ambiguity_threshold: 0.1
+  #    core_fallback_action_name: "action_default_fallback"
+
+  #  # 3. Intent classification và entity extraction
+  #  - name: DIETClassifier
+  #    epochs: 50  # Tăng số epochs để model học tốt hơn
+  #    constrain_similarities: true
+  #    entity_recognition: true
+  #    intent_classification: true
+  #
+  #  # 4. Entity processing
+  #  - name: EntitySynonymMapper
+  #
+  #  # 5. Response selection và fallback
+  #  - name: ResponseSelector
+  #    epochs: 50  # Tăng số epochs
+  #    constrain_similarities: true
+  #  - name: FallbackClassifier
+  #    threshold: 0.3
+  #    ambiguity_threshold: 0.01

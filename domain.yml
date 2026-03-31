@@ -1,0 +1,123 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - thank_you
+  - search_cabin
+  - search_service
+  - view_booking_status
+  - view_reviews
+  - edit_profile
+  - help
+  - ask_hotel_address
+  - ask_hotel_contact
+  - ask_hotel_facilities
+  - ask_checkin_checkout_time
+  - ask_hotel_policies
+  - faq_payment_methods
+  - faq_discount_offers
+  - faq_late_checkin
+  - make_complaint
+
+entities:
+  - location
+  - price
+  - room_type
+  - amenity
+  - room_size
+  - occupancy
+  - check_in
+  - service
+  - status
+  - review
+  - place
+  - stay
+  - vacation
+  - guest
+  - contact_info
+  - address
+  - personal_info
+  - profile_picture
+  - username
+  - name
+  - ask_hotel_address
+  - ask_hotel_contact
+  - policy_type
+  - payment_method
+  - payment_option
+  - discount_type
+  - checkin_time
+  - issue
+
+
+actions:
+  # Custom Actions
+  - action_search_cabin
+  - action_search_service
+  - action_view_booking_status
+  - action_leave_review
+  - action_view_reviews
+  - action_edit_profile
+  - action_help
+  - action_provide_hotel_address
+  - action_provide_hotel_contact
+  - action_list_hotel_facilities
+  - action_explain_hotel_policy
+  - action_list_discounts
+  - action_explain_service_inclusions
+  - action_explain_late_checkin
+  - action_handle_complaint
+  - action_default_fallback
+
+
+responses:
+  utter_greet:
+    - text: "Hello! Welcome to our cabin booking service. How can I help you today?"
+
+  utter_goodbye:
+    - text: "Thank you for using our service. Have a great day!"
+    - text: "Goodbye! We hope to see you again soon."
+
+  utter_welcome:
+    - text: "You're welcome! Is there anything else I can help you with?"
+    - text: "Happy to help! Do you need any further assistance?"
+
+
+  utter_review_thanks:
+    - text: "Thank you for sharing your review. We appreciate your feedback!"
+    - text: "Your review has been submitted. We value your opinion."
+
+
+  utter_checkin_checkout_times:
+    - text: "The check-in time is from 2:00 PM, and the check-out time is until 11:00 AM."
+    - text: "If you need early check-in or late check-out, please contact the front desk for availability."
+
+  utter_payment_methods:
+    - text: |
+        We accept the following payment methods:
+        - PayPal
+        - Direct payment upon check-in
+        Let us know if you have further questions!
+
+  utter_complaint_received:
+    - text: "We're sorry to hear about your issue. Our customer service team will contact you soon to resolve this."
+    - text: "Thank you for bringing this to our attention. We take your concerns seriously and will investigate promptly."
+
+
+  utter_default:
+    - text: "I'm sorry, I didn't understand that. Could you please rephrase or ask something specific?"
+    - text: "I'm not sure I understand. Can you provide more details?"
+
+  utter_out_of_scope:
+    - text: "I can help with hotel-related queries. Would you like to know about our services, booking, or facilities?"
+
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+
+
+
+

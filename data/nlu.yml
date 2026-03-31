@@ -1,0 +1,2544 @@
+version: "3.1"
+
+
+nlu:
+  - intent: greet
+    examples: |
+      - hey
+      - hello
+      - hi
+      - hello there
+      - good morning
+      - good evening
+      - moin
+      - hey there
+      - let's go
+      - hey dude
+      - goodmorning
+      - goodevening
+      - good afternoon
+      - Hi there!
+      - Hello!
+      - Hi, I need support
+      - Good morning
+      - Hi, how are you?
+      - Hey, can you help me?
+      - Hi bot
+      - Hello bot
+      - Hi, nice to meet you
+      - Hello, is anyone there?
+      - Greetings
+      - Good day
+      - Hi there, how's it going?
+      - Hi, how are you doing today?
+      - Hey, what's up?
+      - Hi! Long time no see!
+      - Hello, anyone available to chat?
+      - Hey, can we talk?
+      - Good day to you!
+      - Morning!
+      - Evening!
+      - Greetings to you!
+      - Hi, do you have a moment?
+      - Hi, just wanted to say hello.
+      - Hello, I have a question.
+      - Good day, can we talk?
+      - Good evening to you!
+      - Hey bot, what’s up?
+      - Hi bot, are you there?
+      - Hey, do you understand me?
+      - Hi, I hope you're doing well.
+      - Hello, hope you’re having a good day.
+      - Hi friend, are you there?
+      - Good morning! How’s your day?
+      - Hey, I wanted to ask something.
+      - Hi! Is anyone there?
+      - Hello bot, nice to meet you.
+      - Hi assistant, are you there?
+      - Hey assistant, can we chat?
+      - Hey! Can we start?
+      - Hi all, what's new?
+      - Hello, hope you’re doing great.
+      - Hey there, I’m looking for advice.
+      - Hi team, anyone here?
+      - Hello there, can I get some support?
+      - Hi again, I need more help.
+      - Hello! Let’s chat.
+      - Greetings bot, how are you?
+      - Hi everyone, anyone online?
+      - Good day, I have a question.
+      - Hi there! What's new with you?
+      - Hey, can you help with my problem?
+      - Hello there! How are you doing?
+      - Hi bot, what can you do for me?
+      - Hello, can I ask something?
+      - Hi all! How’s everything?
+      - Hello! Anyone to chat with?
+      - Good day, bot! Can we talk?
+      - Hi, hope you’re available.
+      - Hello! Who am I speaking to?
+      - Good evening bot, how’s it going?
+      - Hi, what can I ask you today?
+      - Hey, are you available to chat?
+      - Hello bot, can we start?
+      - Good morning! I have a quick question.
+      - Hi there, anyone to help me?
+      - Hi there, is this a good time?
+      - Hello! Anyone available?
+      - Good afternoon! Are you free?
+      - Hi bot! Could you answer a question?
+      - Hello! Can I talk to a bot?
+      - Hi there, hope I’m not bothering.
+      - Hello bot, good day to you!
+      - Hey bot, good morning!
+      - Hello, do you have a moment?
+      - Hi there! It’s nice to see you.
+      - Hey bot, what’s up today?
+      - Hi bot, hope you’re ready to chat.
+      - Hey! Is now a good time?
+      - Good morning! Let’s talk.
+      - Hello bot, I need a hand.
+      - Good day bot, can we chat?
+      - Hello, can I seek some advice?
+      - Hi friend, do you have time?
+      - Hi bot, anyone around?
+      - Hello, hope you’re up for a chat.
+      - Hey bot, are you free to talk?
+      - Hi bot! How’s everything?
+      - Hi bot! Let’s get started.
+      - Hello again! Can we continue?
+      - Hey bot, are you ready to go?
+      - Hello friend, can you support me?
+      - Hello bot, can we chat now?
+      - Hi bot, are you open to chat?
+      - Hello again! What’s new?
+      - Hi there! Let’s start our session.
+      - Hello bot, need some guidance here.
+      - Hi bot, good afternoon!
+      - Hey there, are you online?
+      - Hi again! What’s up?
+      - Good day bot! Can I ask something?
+      - Hello! Nice to meet you again.
+      - Hi there! Ready for some questions?
+      - Sup?
+      - Howdy!
+      - Yo!
+      - Hiya!
+      - What’s up?
+      - Wassup?
+      - Hey hey!
+      - Sup bot!
+      - Yo, what’s good?
+      - Yo, bot!
+      - What’s cracking?
+      - What’s going on?
+      - Hey buddy!
+      - Sup dude?
+      - What’s new?
+      - Yo, what’s up with you?
+      - Hi there, what’s good?
+      - Yo, you there?
+      - Hey friend!
+      - How’s it going, pal?
+      - Yo dude!
+      - Sup, you got a sec?
+      - Yo, you busy?
+      - Yo, you online?
+      - What’s good?
+      - Yo, what’s goin’ on?
+      - Sup there!
+      - What’s good today?
+      - Howdy bot, any tips?
+      - Yo, you free?
+      - Sup, can we chat?
+      - Hey champ!
+      - Hey mate!
+      - What’s up today?
+      - Yo, friend!
+      - Howdy, anyone there?
+      - Hey bestie!
+      - Sup assistant!
+      - Heyyy bot!
+
+
+  - intent: goodbye
+    examples: |
+      - Goodbye
+      - Farewell
+      - See you again!
+      - Goodbye, thank you!
+      - Bye bye!
+      - bye
+      - bye bye
+      - see you around
+      - see you later
+      - good night
+      - catch you later
+      - have a nice day
+      - see you soon
+      - take care
+      - until next time
+      - goodbye for now
+      - see ya
+      - farewell friend
+      - catch you on the flip side
+      - Bye!
+      - Goodbye!
+      - See you!
+      - See ya!
+      - Later!
+      - Catch you later!
+      - Talk to you soon!
+      - See you next time!
+      - Bye for now!
+      - Gotta go!
+      - Peace out!
+      - Take care!
+      - Bye bye!
+      - Catch ya later!
+      - Farewell!
+      - I’m out!
+      - See you around!
+      - Later gator!
+      - Smell ya later!
+      - Cya!
+      - I’ll catch you later!
+      - See you in a bit!
+      - I’m off!
+      - Take it easy!
+      - Have a great day!
+      - Have a good one!
+      - See ya later, alligator!
+      - Peace!
+      - Bye-bye, see you soon!
+      - Later on!
+      - See ya soon!
+      - See you next time!
+      - Bye, take care!
+      - Have a nice day!
+      - Until next time!
+      - I’ll be off now!
+      - Good night!
+      - Good evening, goodbye!
+      - Bye bot!
+      - Bye now!
+      - Gotta head out!
+      - Heading out, bye!
+      - Bye, take it easy!
+      - Talk to you later!
+      - Peace and out!
+      - Adios!
+      - Ciao!
+      - Au revoir!
+      - Catch you on the flip side!
+      - Take care, see you!
+      - Gotta bounce!
+      - So long!
+      - I’m logging off!
+      - Bye-bye, bot!
+      - Bye, see you again!
+      - Take it easy, bye!
+      - I’m out of here!
+      - Bye, have a good one!
+      - Until next time, goodbye!
+      - I’m signing off!
+      - Bye, talk to you later!
+      - Alright, see you!
+      - Be seeing you!
+      - Gotta run!
+      - Later days!
+      - Catch you on the other side!
+      - See you around, buddy!
+      - Later, see you!
+      - Take care, bye!
+      - Bye, have a good night!
+      - I’m off now, bye!
+      - Adios, amigo!
+      - Cya later, take care!
+      - Toodles!
+      - Bye, my friend!
+      - See you soon, bye!
+      - Catch ya next time!
+      - Goodbye for now!
+      - Gotta jet!
+      - Take care now!
+      - Till next time!
+      - I’m peacing out!
+      - I’ll catch you later, buddy!
+      - Take it easy, see ya!
+      - So long, my friend!
+      - I’m out, bye!
+      - Catch you later, pal!
+      - I’ll see you around!
+      - Bye, see ya next time!
+      - Peace out, friend!
+      - Good night, goodbye!
+      - Cya, take care!
+      - Till we meet again!
+      - Have a good one, see ya!
+      - Bye, chat later!
+      - Bye-bye, have a good day!
+      - Goodbye, stay safe!
+      - Alright, take care, bye!
+      - Goodbye, all the best!
+      - I’m heading out, see ya!
+      - Catch ya, take care!
+      - Bye for now, see ya!
+
+
+  - intent: thank_you
+    examples: |
+      - Thank you
+      - Thank you very much!
+      - Thank you for your help
+      - Thanks, I understand now
+      - Thanks!
+      - thanks
+      - many thanks
+      - appreciate it
+      - thank you so much
+      - thanks a lot
+      - perfect thank you
+      - thanks for your help
+      - thanks for the help
+      - great, thanks
+      - that's helpful, thanks
+      - awesome, thanks
+      - you're a lifesaver, thanks
+      - that's perfect, thank you
+      - really appreciate it
+      - Thanks a lot!
+      - Thank you very much!
+      - I appreciate it!
+      - I really appreciate your help.
+      - Many thanks!
+      - I owe you one!
+      - Much appreciated!
+      - I’m grateful!
+      - Thanks so much!
+      - Thanks a million!
+      - Thanks for the support!
+      - Thank you for your assistance!
+      - I can’t thank you enough.
+      - I really appreciate that.
+      - Cheers!
+      - I’m so thankful!
+      - You’re a lifesaver!
+      - You’re the best, thanks!
+      - I’m very thankful for that.
+      - Big thanks!
+      - I couldn’t have done it without you.
+      - You’re amazing, thank you!
+      - That was helpful, thanks!
+      - I’m so grateful for your help.
+      - Thank you kindly.
+      - That’s really nice of you, thanks!
+      - A thousand thanks!
+      - You’re awesome, thank you!
+      - Thanks, I owe you big time!
+      - You rock, thanks!
+      - I really needed that, thank you!
+      - I’m in your debt, thanks!
+      - Heartfelt thanks!
+      - Thanks a bunch!
+      - I’m very much obliged!
+      - Thanks, you’ve been great!
+      - I appreciate your time.
+      - Thanks for the assistance!
+      - That means a lot, thanks!
+      - Thank you, that was helpful!
+      - Thanks, that really helped!
+      - Thanks for being so helpful!
+      - Much obliged!
+      - I can’t express how grateful I am.
+      - I’m deeply thankful.
+      - You’ve been so helpful, thanks!
+      - I’ll never forget your help, thanks!
+      - A huge thank you!
+      - I’m beyond grateful!
+      - Thank you for going above and beyond!
+      - You made my day, thanks!
+      - Can’t thank you enough!
+      - A big thank you for your help!
+      - I’m eternally grateful!
+      - I’m incredibly grateful, thank you!
+      - I really needed that, thanks!
+      - Thank you, it was a big help!
+      - Thank you for your guidance.
+      - Thanks for your patience.
+      - Thank you for your support!
+      - You’ve been very helpful, thank you!
+      - Thank you for everything!
+      - I truly appreciate it.
+      - I’m truly grateful for that.
+      - Thanks a ton!
+      - Thank you, that was exactly what I needed.
+      - That was really kind of you, thanks!
+      - Thank you for all the hard work.
+      - You’re too kind, thank you!
+      - Thanks, you’re a lifesaver!
+      - I’m indebted to you, thank you!
+      - Thanks, I’m really grateful.
+      - I appreciate it, you’re awesome!
+      - I don’t know what I’d do without you.
+      - I’ll always be grateful, thank you!
+      - So grateful for your help!
+      - Thanks for being there for me.
+      - You’ve really helped me out, thanks!
+      - A world of thanks!
+      - You’re so thoughtful, thank you!
+      - My deepest gratitude!
+      - I can’t express my gratitude enough.
+      - Thanks, that was very thoughtful.
+      - I’m super grateful, thank you!
+      - You went above and beyond, thanks!
+      - Thanks, that was very helpful.
+      - You have my gratitude!
+      - Thanks for the great help!
+      - Thank you, you’re the best!
+      - I’m forever thankful.
+      - Thanks, that means a lot.
+      - You’ve been amazing, thank you!
+      - Thank you, I’m so grateful!
+      - You’ve made a difference, thanks!
+      - A big thanks to you!
+      - I’m incredibly thankful.
+      - Thank you from the bottom of my heart.
+      - I’m truly appreciative, thank you!
+      - I couldn’t have done it without you, thanks!
+      - You’re a gem, thank you!
+      - So many thanks!
+      - Thanks a whole lot!
+      - You’ve been incredibly kind, thanks!
+      - I’m overwhelmed with gratitude, thank you!
+      - Thanks, I’m so appreciative!
+
+  - intent: search_cabin
+    examples: |
+      - I want to find a cabin near the [beach](location)
+      - Are there any cabins under [1 thousand dollar](price)?
+      - Find me a [2 bedroom](room_size) cabin
+      - Are there any cabins under [1000] dollar(price)?
+      - I need a cabin with a [kitchen](amenity) and [balcony](amenity)
+      - Show me available cabins
+      - I need a [2 bedroom](room_size) cabin
+      - Need a [1 bedroom](room_size) cabin
+      - Looking for a [studio](room_type) cabin
+      - Find me an cabin under [1000USD](price)
+      - Cabins near the [mountain](location)
+      - cabin for [4 people](occupancy)
+      - cabin for [3 people](occupancy)
+      - cabin for [2 people](occupancy)
+      - cabin for [one person](occupancy)
+      - cabin for [two people](occupancy)
+      - cabin for [four people](occupancy)
+      - Looking for a cabin
+      - Search for a place to stay
+      - Need a place with [ocean view](location)
+      - Cabins with [parking space](amenity)
+      - Find me a [luxury](room_type) cabin
+      - Any [studio](room_type) cabins available?
+      - Searching for a [penthouse](room_type) cabin
+      - Show cabins with [swimming pool](amenity)
+      - Cabins near [city center](location)
+      - Find me a [cheap](price) cabin
+      - Looking for [furnished](amenity) cabins
+      - Cabins with [gym](amenity) facility
+      - [Pet-friendly](amenity) cabins
+      - Show me [family](room_type) cabins
+      - Are there any [vacation](room_type) cabins?
+      - Looking for a cabin near [tourist spots](location)
+      - Find me a cabin with [mountain view](location)
+      - Any cabins available for [short-term rental](price)?
+      - I need a [private](room_type) cabin
+      - Searching for a cabin with [high-speed internet](amenity)
+      - Show me [affordable](price) cabins
+      - I want to stay in a cabin with a [hot tub](amenity)
+      - Find a cabin with a [private pool](amenity)
+      - Cabins with [laundry service](amenity)
+      - I’m looking for a [secluded](room_type) cabin
+      - Any cabins available for a [weekend stay](check_in)?
+      - Show me [spacious](room_type) cabins
+      - Looking for a cabin with [air conditioning](amenity)
+      - Cabins that allow [pets](amenity)
+      - Cabins with a [scenic view](location)
+      - Find me a cabin with [outdoor space](amenity)
+      - I want to rent a [cozy](room_type) cabin
+      - Searching for a cabin with [multiple bedrooms](room_type)
+      - Need a cabin close to [public transport](location)
+      - Show cabins available for [holiday season](check_in)
+      - Looking for a cabin with nearby [hiking trails](location)
+      - I’d like a cabin with [complimentary breakfast](amenity)
+      - Cabins with [kids' play area](amenity)
+      - Show me [budget friendly](price) cabins
+      - Looking for a cabin near [shopping areas](location)
+      - Are there cabins with [workspace](amenity) or desk?
+      - Find me a cabin with [smart TV](amenity)
+      - Need a cabin with [wheelchair accessibility](amenity)
+      - Cabins with [barbecue facilities](amenity)
+      - Show cabins available for [group stays](room_type)
+      - Looking for a [private beach](location) cabin
+      - Cabins close to [nightlife areas](location)
+      - Find me a cabin for a [long-term stay](price)
+      - Looking for cabins with [extra amenities](amenity)
+      - Show me [weekend getaway](check_in) cabins
+      - Are there any [eco-friendly](amenity) cabins?
+      - Cabins with [airport shuttle service](amenity)
+      - Find a cabin with a [fireplace](amenity)
+      - Show [family-friendly](room_type) cabins
+      - Searching for a cabin with a [library](amenity)
+      - Any [lakeside](location) cabins available?
+      - Looking for a cabin with [yoga space](amenity)
+      - I need a cabin with [housekeeping service](amenity)
+      - Show me [exclusive](room_type) cabins
+      - Cabins with [24/7 security](amenity)
+      - I’d like a [rustic](room_type) cabin
+      - Find cabins with [full kitchen amenities](amenity)
+      - Looking for a [minimalist](room_type) cabin
+      - Show me [all-inclusive](amenity) cabins
+      - Searching for a cabin near [water activities](location)
+      - Any cabins with [rooftop access](amenity)?
+      - Looking for a [luxury](room_type) cabin near [nature](location)
+      - Need a cabin with a [sauna](amenity)
+      - Cabins with [easy check-in process](amenity)
+      - Find me a cabin near the [airport](location)
+      - Are there [romantic](room_type) cabins for [couples](room_type)?
+      - Show me cabins with [spa access](amenity)
+      - Need a cabin with a [garden](amenity)
+      - Looking for cabins for [team retreats](room_type)
+      - Find me a cabin that accepts [online booking](amenity)
+      - Are there any [quiet](room_type) cabins for [relaxation](room_type)?
+      - Searching for [pet-friendly](amenity) cabins with [yard](amenity)
+      - Need a cabin with [free parking](amenity)
+      - Find me a cabin with scenic [hiking trails](location) nearby
+      - Looking for a [modern](room_type) cabin with [latest amenities](amenity)
+      - Show cabins available for [this weekend](check_in)
+      - Any [last-minute](check_in) cabin deals available?
+      - Find me a cabin with [city view](location)
+      - I want to find a cabin [near the mountains](location)
+      - looking for a cabin under [500](price)
+      - show me cabins [in the countryside](location)
+      - find cabins for [next month](check_in)
+      - I need a [3 bedroom](room_type) cabin
+      - search for cabins close to the [airport](location)
+      - are there any cabins available [this Friday](check_in)
+      - looking for [oceanfront](location) accommodation
+      - show available cabins under [300 USD](price)
+      - find me a [deluxe](room_type) cabin
+      - I’m searching for cabins [near the shopping district](location)
+      - any cabins [below 150](price)?
+      - can you show cabins [downtown](location)?
+      - looking for a cabin [for two nights](check_in)
+      - I want a [studio](room_type) cabin
+      - find me a cabin [near popular landmarks](location)
+      - show me cabins [for the weekend](check_in)
+      - looking for a [penthouse](room_type) cabin
+      - do you have any cabins [in the historic district](location)?
+      - I’m looking for a cabin [under 250](price)
+      - can you find cabins in the [suburbs](location)?
+      - searching for cabins [starting tomorrow](check_in)
+      - need a [one bedroom](room_type) cabin
+      - find cabins along the [river](location)
+      - show me all cabins available [for next weekend](check_in)
+      - looking for a [luxury suite](room_type) cabin
+      - do you have cabins near the [main square](location)?
+      - show cabins in the [countryside](location) under [2000](price)
+      - find a cabin [for this Thursday](check_in) under [1500](price)
+      - I need a [three bedroom](room_type) cabin [close to the mountains](location)
+      - looking for [city view](location) accommodation
+      - can you find me a cabin [for tonight](check_in)?
+      - show available cabins [under 10000USD](price) [for tomorrow](check_in)
+      - find a [family-friendly](room_type) cabin [near the lakeside](location)
+      - do you have cabins available [this month](check_in)?
+      - find me a cabin with a [sea view](location)
+      - find me a cabin with a [seaside](location)
+      - I’m searching for a cabin next to the [forest](location)
+      - any [villa](room_type) cabins under [300](price)?
+      - show me cabins with a [mountain](location) view under [2000](price)
+      - I’d like a [single room](room_type) cabin [by the beach](location)
+      - are there cabins available [this holiday season](check_in)?
+      - find me an [executive suite](room_type) cabin [in the city center](location)
+      - show me available cabins [near the ski resort](location)
+      - do you have cabins available [on New Year’s Eve](check_in)?
+      - find a [cozy](room_type) cabin [in the village](location)
+      - show cabins [for next Wednesday](check_in) under [1000](price)
+      - can you find cabins by the [lakeside](location) for [next weekend](check_in)?
+      - looking for [budget](room_type) cabins [in the town center](location)
+      - find me a [deluxe suite](room_type) cabin [on the beach](location)
+      - are there any [romantic](room_type) cabins available [this weekend](check_in)?
+      - I’d like a [bungalow](room_type) cabin [near hiking trails](location)
+      - show cabins [under 5000](price) [near the river](location)
+      - find a cabin [next week](check_in) [close to the mountains](location)
+      - do you have any [family](room_type) cabins available [for the holiday](check_in)?
+      - I’m looking for a cabin [near local attractions](location) under [2500](price)
+      - searching for a [single bedroom](room_type) cabin [for the summer](check_in)
+      - show me [garden view](location) cabins available [this Friday](check_in)
+      - find a cabin [for a weekend stay](check_in) [in the hills](location)
+      - I’m looking for a [luxury](room_type) cabin [in the city](location)
+      - can you find a [two bedroom](room_type) cabin [near the harbor](location)?
+      - do you have any cabins [in rural areas](location) available [next week](check_in)?
+      - I need a [basic](room_type) cabin [for tonight](check_in)
+      - find cabins near [parks](location) [under 150](price)
+      - show available cabins [with balcony](location) [under 1000](price)
+      - looking for a cabin [for a holiday stay](check_in) [near the mountains](location)
+      - find me a [pet-friendly](room_type) cabin [close to downtown](location)
+      - I’m looking for a [quiet](room_type) cabin [with a river view](location)
+      - Are there any [pet-friendly](amenity) cabins [close to nature](location)?
+      - Find a cabin [suitable for family gatherings](room_type)
+      - Show me cabins with [EV charging stations](amenity)
+      - Looking for a cabin that has [cycling trails nearby](location)
+      - Need a cabin with a [fire pit](amenity)
+      - Any [eco-friendly](amenity) cabins available for [the weekend](check_in)?
+      - Can you find a cabin with a [private beach](location) area?
+      - Show [glamping cabins](room_type) with [luxury amenities](amenity)
+      - I want a cabin with a [scenic riverfront view](location)
+      - Looking for a cabin [away from city noise](location)
+      - Find a [large cabin](room_type) for [family reunions](check_in)
+      - Show me [seaside](location) cabins with [fully equipped kitchens](amenity)
+      - I need a cabin with [biking trails](location) nearby under [1000](price)
+      - Any cabins for [a long holiday](check_in) with [relaxation amenities](amenity)?
+      - Looking for a [budget cabin](room_type) that allows [late check-in](amenity)
+      - Find cabins between [500](price_min) and [1000](price_max) dollars
+      - Find cabins between [200USD](price_min) and [1000USD](price_max) dollars
+      - Find cabins between [200USD](price_min) and [1000USD](price_max) dollars
+      - Show me rooms from [300USD](price_min) to [1500USD](price_max)
+      - I want cabins priced [250USD](price_min) to [1200USD](price_max)
+      - Looking for accommodations between [180USD](price_min) and [800USD](price_max)
+
+  - intent: search_service
+    examples: |
+      - Do you offer [spa](service) services?
+      - I want to know if there is [laundry](service) available
+      - Does the cabin have a [gym](service)?
+      - Is there a [swimming pool](service)?
+      - What are the [dining options](service) here?
+      - Are there any [babysitting](service) services?
+      - Does the place offer [airport transfer](service)?
+      - Is there a [concierge](service) service available?
+      - Do you provide [room service](service)?
+      - I’m looking for a [massage](service) service
+      - Do you have any [car rental](service) services?
+      - Is there an option for [breakfast](service) included?
+      - Can I get [Wi-Fi](service) here?
+      - Does the hotel have [parking](service)?
+      - Are there [event spaces](service) available?
+      - Is there a [conference room](service)?
+      - Can I book a [guided tour](service) through the hotel?
+      - Do you have a [business center](service)?
+      - Is there a [bar](service) on the premises?
+      - Do you offer [pet-friendly](service) facilities?
+      - Are there any [bike rentals](service) available?
+      - Is there [laundry and dry cleaning](service) here?
+      - Do you provide [child care](service)?
+      - Is there an [in-room dining](service) option?
+      - Can I use the [fitness center](service)?
+      - Are there [courtesy shuttles](service) to nearby locations?
+      - Do you offer [daily housekeeping](service)?
+      - Is there a [24-hour front desk](service)?
+      - Are there [valet parking](service) services?
+      - Do you have a [sauna](service) available?
+      - Is there [air conditioning](service) in the rooms?
+      - Can I request a [wake-up call](service)?
+      - Is there a [jacuzzi](service) on site?
+      - Do you have [meeting rooms](service) for business purposes?
+      - Is there a [library](service) available for guests?
+      - Do you provide [snack bars](service) or vending machines?
+      - Can I use the [tennis court](service)?
+      - Are there any [karaoke](service) rooms?
+      - Do you offer [guided hiking](service) tours?
+      - Is there an [on-site restaurant](service)?
+      - Can I request [extra pillows](service)?
+      - Do you have a [gift shop](service) here?
+      - Do you have a [safe deposit box](service) available?
+      - Do you have a [game room](service) for kids?
+      - Are there any [spa packages](service)?
+      - Can I book a [private chef](service)?
+      - Do you offer [beachfront cabanas](service)?
+      - Is there a [hair salon](service) on site?
+      - Do you have a [laundromat](service) for guests?
+      - Is there a [dog walking](service) service?
+      - Are there [campfire facilities](service)?
+      - Can I request a [late checkout](service)?
+      - Do you have a [playground](service) for kids?
+      - Is there an [ice skating rink](service) nearby?
+      - Do you offer [canoe rentals](service)?
+      - Are there any [fishing](service) activities available?
+      - Do you provide [horseback riding](service)?
+      - Can I join a [wine tasting](service) event?
+      - Is there [nightlife](service) nearby?
+      - Do you offer [personalized tour guides](service)?
+      - Can I arrange for a [car with driver](service)?
+      - Do you offer [babysitting](service) during the evening?
+      - Can I sign up for a [cooking class](service)?
+      - Are there [weekly events](service) for guests?
+      - Do you offer [wheelchair assistance](service)?
+      - Is there a [quiet room](service) available?
+      - Do you have any [electric vehicle charging](service) stations?
+      - Are there [surfboard rentals](service) available?
+      - Do you provide [private boat rentals](service)?
+      - Can I rent a [snorkeling](service) kit?
+      - Are there any [on-site activities](service) for kids?
+      - Do you have [night tours](service) available?
+      - Is there a [self-service laundry](service)?
+      - Can I get an [extra towel](service)?
+      - Is there a [sun deck](service) with loungers?
+      - Do you offer [airport shuttle](service)?
+      - Do you provide [soundproof rooms](service)?
+      - Are there any [walking tours](service)?
+      - Do you have [beach access](service)?
+      - Is there [premium Wi-Fi](service)?
+      - Do you provide [guided city tours](service)?
+      - Can I book a [private spa session](service)?
+      - Are there [tennis lessons](service) available?
+      - Is there a [juice bar](service)?
+      - Do you have [fire pits](service) on site?
+      - Is there a [courtesy phone](service) in the lobby?
+      - Do you offer [tailored packages](service) for events?
+      - do you have [spa](service) service?
+      - when does the [massage](service) service close?
+      - is [breakfast](service) included?
+      - looking for [laundry](service) service
+      - do you offer [airport transfer](service)?
+      - need [room service](service)
+      - what [gym](service) facilities do you have?
+      - is there [wifi](service) in rooms?
+      - Do you offer [spa](service) services?
+      - I want to know if there is [laundry](service) available
+      - Does the cabin have a [gym](service)?
+      - Is there a [swimming pool](service)?
+      - What are the [dining options](service) here?
+      - Are there any [babysitting](service) services?
+      - Does the place offer [airport transfer](service)?
+      - Is there a [concierge](service) service available?
+      - Do you provide [room service](service)?
+      - I’m looking for a [massage](service) service
+      - Do you have any [car rental](service) services?
+      - Is there an option for [breakfast](service) included?
+      - Can I get [Wi-Fi](service) here?
+      - Does the hotel have [parking](service)?
+      - Are there [event spaces](service) available?
+      - Is there a [conference room](service)?
+      - Can I book a [guided tour](service) through the hotel?
+      - Do you have a [business center](service)?
+      - Is there a [bar](service) on the premises?
+      - Do you offer [pet-friendly](service) facilities?
+      - Are there any [bike rentals](service) available?
+      - Is there [laundry and dry cleaning](service) here?
+      - Do you provide [child care](service)?
+      - Is there an [in-room dining](service) option?
+      - Can I use the [fitness center](service)?
+      - Are there [courtesy shuttles](service) to nearby locations?
+      - Do you offer [daily housekeeping](service)?
+      - Is there a [24-hour front desk](service)?
+      - Are there [valet parking](service) services?
+      - Do you have a [sauna](service) available?
+      - Is there [air conditioning](service) in the rooms?
+      - Can I request a [wake-up call](service)?
+      - Is there a [jacuzzi](service) on site?
+      - Do you have [meeting rooms](service) for business purposes?
+      - Is there a [library](service) available for guests?
+      - Do you provide [snack bars](service) or vending machines?
+      - Can I use the [tennis court](service)?
+      - Are there any [karaoke](service) rooms?
+      - Do you offer [guided hiking](service) tours?
+      - Is there an [on-site restaurant](service)?
+      - Can I request [extra pillows](service)?
+      - Do you have a [gift shop](service) here?
+      - Is there an [ATM](service) in the building?
+      - Do you have a [safe deposit box](service) available?
+      - Are there [conference facilities](service)?
+      - Can I rent a [golf cart](service)?
+      - Is there a [personal trainer](service) in the gym?
+      - Do you provide [24-hour security](service)?
+      - Are there [cooking classes](service) available?
+      - Is there a [tourist information desk](service)?
+      - Do you offer [family-friendly](service) services?
+      - Are there [eco-friendly](service) options?
+      - Do you have a [fireplace](service) in the lobby?
+      - Can I rent a [private dining](service) room?
+      - Is there a [yoga class](service) available?
+      - Do you offer [art classes](service) for guests?
+      - Is there [live music](service) on weekends?
+      - Do you have a [game room](service) for kids?
+      - Are there any [spa packages](service)?
+      - Can I book a [private chef](service)?
+      - Do you offer [beachfront cabanas](service)?
+      - Is there a [hair salon](service) on site?
+      - Do you have a [laundromat](service) for guests?
+      - Is there a [dog walking](service) service?
+      - Are there [campfire facilities](service)?
+      - Can I request a [late checkout](service)?
+      - Do you have a [playground](service) for kids?
+      - Is there an [ice skating rink](service) nearby?
+      - Do you offer [canoe rentals](service)?
+
+
+
+  - intent: view_booking_status
+    examples: |
+      - Check the status of my booking
+      - Has my booking been confirmed?
+      - I want to know the current status of my booking
+      - What is the status of my booking?
+      - Show me the status of my apartment booking
+      - is my booking confirmed?
+      - booking status please
+      - check my reservation status
+      - what's happening with my booking?
+      - can you tell me about my booking?
+      - need to know my booking status
+      - is my reservation confirmed?
+      - status update on my booking
+      - check my order status
+      - verify my booking status
+      - booking confirmation status
+      - show booking details
+      - what's the status of my reservation?
+      - did my booking go through?
+      - update on my booking please
+      - Check the status of my booking
+      - Has my booking been confirmed?
+      - I want to know the current status of my booking
+      - What is the status of my booking?
+      - Show me the status of my apartment booking
+      - Is my booking confirmed?
+      - Booking status please
+      - Check my reservation status
+      - What's happening with my booking?
+      - Can you tell me about my booking?
+      - Need to know my booking status
+      - Is my reservation confirmed?
+      - Status update on my booking
+      - Check my order status
+      - Verify my booking status
+      - Booking confirmation status
+      - Show booking details
+      - What's the status of my reservation?
+      - Did my booking go through?
+      - Update on my booking please
+      - Could you check if my booking is confirmed?
+      - Any update on my reservation status?
+      - I’m wondering if my booking has been accepted
+      - Do you have any details about my reservation?
+      - Am I booked yet?
+      - Has my reservation been processed?
+      - What’s the latest on my booking?
+      - I’d like to confirm if my booking is successful
+      - Could you tell me if my reservation was successful?
+      - I need an update on my apartment booking
+      - Was my booking confirmed or not?
+      - Do I have a confirmed booking?
+      - Can you verify my booking went through?
+      - Has my booking been approved?
+      - I want to know if my reservation is confirmed
+      - Did my booking not go through?
+      - Was my booking rejected?
+      - Has my booking not been confirmed yet?
+      - Can you tell me why my booking is pending?
+      - Is there any reason my booking might not be confirmed?
+      - Can you tell me if there’s an issue with my booking?
+      - Was there a problem confirming my reservation?
+      - Do I still not have a confirmation for my booking?
+      - Is there any update on why my booking is not confirmed?
+      - Was my reservation denied?
+      - Is my booking [confirmed](status)?
+      - Can you check if my reservation is [pending](status)?
+      - What is the status of my booking? Is it [approved](status)?
+      - Has my booking been [rejected](status)?
+      - Could you tell me if my booking is [confirmed](status)?
+      - I want to know if my reservation is still [pending](status)
+      - Can you update me on my booking status? Is it [approved](status) yet?
+      - Has my booking been marked as [rejected](status)?
+      - Please check if my booking is [confirmed](status) now
+      - Is the status of my reservation [approved](status)?
+      - Tell me if my booking is currently [pending](status)
+      - Do you know if my booking has been [rejected](status)?
+      - What does it say about my booking? Is it [confirmed](status)?
+      - Show me the status of my booking. Is it [approved](status) or still [pending](status)?
+      - Can you see if my booking is [rejected](status) or [approved](status)?
+      - What is the status of my booking?
+      - Has my booking been [unconfirmed](status)?
+      - Please check if my reservation is [check in](status) ready
+      - Is my booking [check out](status)?
+      - Can you verify if my booking is still [pending](status)?
+      - Show me the [confirmed](status) booking status
+      - I’d like to see if my booking is [approved](status)
+      - Tell me if my reservation is [unconfirmed](status)
+      - Do I need to [check in](status) soon?
+      - Has my booking been [rejected](status)?
+      - Is my current status [check in](status)?
+      - What’s the current status? Is it [check out](status)?
+      - Has my booking gone through as [confirmed](status)?
+      - Please confirm if my booking is [unconfirmed](status)
+      - What does the system say? Is my booking [approved](status)?
+      - Can I know if my booking is marked [pending](status)?
+      - Do I need to do anything to [check in](status)?
+      - Let me know if my booking status is [check out](status)
+      - Has my booking been switched to [unconfirmed](status)?
+      - What’s my booking status—[confirmed](status) or [unconfirmed](status)?
+      - Can you see if I need to [check in](status) now?
+      - Is my booking status [rejected](status) or still [pending](status)?
+      - What is my booking's [check in](status) date?
+      - Is my booking marked as [check out](status)?
+      - Tell me if my booking status is [unconfirmed](status)
+      - Check if I’m set for [check in](status) today
+      - Let me know if my booking is [confirmed](status)
+      - Update me if my reservation status is [approved](status)
+      - I want to verify if my booking is still [unconfirmed](status)
+      - Check the booking—is it [check out](status)?
+      - Is my booking [approved](status) and ready?
+      - What’s the status? Has it been [check in](status) confirmed?
+      - Can you confirm if my booking is [pending](status)?
+      - Tell me if I have an [unconfirmed](status) booking
+      - Please update if my booking is marked for [check out](status)
+      - Is my booking still [rejected](status)?
+      - Confirm if my booking has been [approved](status) or [unconfirmed](status)
+      - Can you check if my booking status is [check in](status)?
+      - Has my reservation been changed to [unconfirmed](status)?
+      - Do I need to prepare for [check out](status) soon?
+      - Show me if my booking is [approved](status)
+      - Let me know if I have to [check in](status) today
+      - Check the status—is it [confirmed](status) or [unconfirmed](status)?
+      - Can you confirm if my booking has been [rejected](status)?
+      - Is my booking scheduled for [check in](status)?
+      - I need to know if my booking is [check out](status) ready
+      - Can you see if my booking status is set as [approved](status)?
+      - Let me know if my reservation is currently [pending](status)
+      - Verify if my booking status is [confirmed](status)
+      - What does my booking status show? Is it [unconfirmed](status)?
+      - Update me if I’m set for [check out](status) today
+
+
+  - intent: view_reviews
+    examples: |
+      - Show me the reviews for this apartment
+      - Does this apartment have good reviews?
+      - Check the reviews from previous guests
+      - I want to see the reviews for the apartment
+      - What are the reviews like for this apartment?
+      - show apartment reviews
+      - read reviews
+      - check ratings
+      - what do others say?
+      - guest reviews
+      - previous reviews
+      - customer feedback
+      - apartment ratings
+      - recent reviews
+      - show all reviews
+      - view guest comments
+      - check feedback
+      - read testimonials
+      - what's the rating?
+      - user reviews
+      - Show me [reviews](review) for the [hotel](place)
+      - I’d like to read [feedback](review) about the [cabin](place)
+      - Can I see [reviews](review) for my [room](place)?
+      - I want to read [reviews](review) for this [location](place)
+      - Can you show me [feedback](review) from previous [guests](guest) at the [hotel](place)?
+      - Show me what people say about the [hotel](place)
+      - I want to read [reviews](review) about this [place](place)
+      - Where can I see [reviews](review) for this [room](place)?
+      - I want to read [feedback](review) about my [stay](stay)
+      - Show me [comments](review) from other guests
+      - Can I see guest [reviews](review) for the [vacation](vacation)?
+      - Are there any [reviews](review) for this [cabin](place)?
+      - I want to read [reviews](review) for my recent [stay](stay)
+      - Can you show me [reviews](review) from people who stayed here?
+      - I’d like to read [comments](review) about the [view](place) from the [hotel](place)
+      - Where can I find [reviews](review) for this [location](place)?
+      - Show me [feedback](review) on the [rooms](place)
+      - I want to see guest [reviews](review) about the [area](place) around the [hotel](place)
+      - Can I view [reviews](review) for my [stay](stay) at the [hotel](place)?
+      - I’d like to see [reviews](review) for this [vacation](vacation)
+      - Are there any [comments](review) from previous guests?
+      - Where can I read [reviews](review) about this [location](place)?
+      - Show me what others have said about this [hotel](place)
+      - Can I read [feedback](review) on this [place](place)?
+      - Are there any [reviews](review) for this [view](place)?
+      - Can you show me [reviews](review) for the [cabin](place) I stayed at?
+      - Where can I read guest [feedback](review) for the [hotel](place)?
+      - I want to read guest [comments](review) about the [location](place)
+      - Are there any [reviews](review) for the [rooms](place)?
+      - Show me guest [reviews](review) for this [location](place)
+      - I want to know what people say about the [hotel](place)
+      - Can I view [reviews](review) for the [place](place) I stayed at?
+      - Show me guest [comments](review) for this [cabin](place)
+      - I want to read [feedback](review) about this [vacation](vacation)
+      - Are there any [reviews](review) for this [stay](stay)?
+      - Where can I find guest [reviews](review) on the [location](place)?
+      - Show me what guests have said about their [stay](stay) here
+      - Can I see what other [guests](guest) have said about the [cabin](place)?
+      - I want to see [reviews](review) about my [stay](stay) experience
+      - Are there any [reviews](review) on the [location](place)?
+      - I’d like to read [feedback](review) on my [room](place)
+      - Show me [comments](review) for this [hotel](place)
+      - Where can I read [reviews](review) from other [guests](guest)?
+      - Can you show me guest [reviews](review) on the [vacation](vacation)?
+      - I’d like to see [comments](review) for the [hotel](place)
+      - Are there any [guest reviews](review) for this [room](place)?
+      - I want to know guest [feedback](review) for this [location](place)
+      - Can you show me guest [feedback](review) about the [hotel](place)?
+      - I want to see what other guests thought about this [vacation](vacation)
+      - Are there [reviews](review) for the [hotel](place) stay?
+      - Show me [guest feedback](review) for my recent [stay](stay) at the [hotel](place)
+      - I’d like to read what other [guests](guest) say about this [place](place)
+      - Can I see some [reviews](review) from other [guests](guest)?
+      - I want to read all the [feedback](review) for this [location](place)
+      - Are there any [comments](review) from previous visitors?
+      - Show me what past [guests](guest) thought of the [room](place)
+      - Can you display some [reviews](review) for this [hotel](place)?
+      - Where can I find guest [feedback](review) about this [cabin](place)?
+      - Please show me [reviews](review) for my recent [vacation](vacation)
+      - I’d like to know what others think about the [location](place)
+      - Are there [reviews](review) for this [place](place)?
+      - Where can I see guest [comments](review) for this [vacation](vacation)?
+      - Show me the [feedback](review) on the [hotel](place)
+      - Can I get [reviews](review) from people who stayed in this [room](place)?
+      - Are there any [reviews](review) for my [stay](stay)?
+      - I want to check what others say about this [location](place)
+      - Show me guest [comments](review) on this [vacation](vacation)
+      - Can you provide [feedback](review) from people who stayed here?
+      - I want to know what previous [guests](guest) said about the [cabin](place)
+      - Can you show me [reviews](review) for this [hotel](place)?
+      - Are there any guest [comments](review) for this [stay](stay)?
+      - I’d like to see [reviews](review) about this [room](place)
+      - Show me what other guests are saying about the [vacation](vacation)
+      - Can I view [feedback](review) from other [guests](guest) on the [location](place)?
+      - Please show guest [comments](review) on the [hotel](place)
+      - Show me [reviews](review) for this [vacation](vacation)
+      - I’d like to read [feedback](review) from past guests
+      - Are there any guest [comments](review) about this [place](place)?
+      - I want to know how people reviewed this [cabin](place)
+      - Show me what other [guests](guest) think of the [room](place)
+      - Where can I read about other guests’ experiences at this [hotel](place)?
+      - Can I view [reviews](review) for my last [vacation](vacation)?
+      - Show me [comments](review) from people who stayed in this [place](place)
+      - Are there any guest [feedback](review) for the [location](place)?
+      - I’d like to read guest [reviews](review) for this [stay](stay)
+      - Show me [reviews](review) for the [place](place) I stayed at
+      - Are there any comments about this [vacation](vacation)?
+      - Can I see [feedback](review) from past [guests](guest) about this [location](place)?
+      - Show me what guests said about their stay in this [room](place)
+      - Can I read some [reviews](review) on this [cabin](place)?
+      - I want to read [comments](review) from previous [guests](guest) about this [hotel](place)
+      - Show me [guest feedback](review) for the [location](place)
+      - Can you show me [reviews](review) for this [vacation](vacation)?
+      - Where can I read about guests’ experiences at this [place](place)?
+      - I’d like to see [reviews](review) for my last [stay](stay)
+      - Show me what people think about this [cabin](place)
+      - Are there any [comments](review) from [guests](guest) about this [room](place)?
+      - Can I read guest [feedback](review) on this [hotel](place)?
+      - I want to see [reviews](review) about the [location](place) where I stayed
+      - Can I view guest [comments](review) about this [vacation](vacation)?
+      - Are there any [reviews](review) for this [stay](stay)?
+      - Show me what past guests thought about the [hotel](place)
+      - I want to know what others think of this [location](place)
+
+  - intent: edit_profile
+    examples: |
+      - Update my personal information
+      - I want to change my email address
+      - Edit my personal profile
+      - How do I change my password?
+      - I want to update my personal information
+      - modify my profile
+      - change my details
+      - update contact info
+      - edit my information
+      - change profile picture
+      - update phone number
+      - modify account details
+      - change my address
+      - update billing information
+      - edit account settings
+      - change user details
+      - update profile settings
+      - modify personal data
+      - change my name
+      - update my preferences
+      - I need to update my profile information
+      - Can you help me change my profile details?
+      - I want to edit my personal information
+      - How do I update my profile?
+      - I’d like to make changes to my account details
+      - Can I change my profile info?
+      - I want to modify my account information
+      - Help me update my profile, please
+      - I need to change some details in my profile
+      - Where can I update my personal info?
+      - I want to edit my profile
+      - How can I change my contact information?
+      - Can I update my email and phone number in my profile?
+      - I’d like to update my address on my profile
+      - I need to correct some details in my account
+      - I want to update my phone number in my profile
+      - How do I edit my name in the profile?
+      - Let me update my profile picture
+      - Can I add more information to my account profile?
+      - I want to revise my personal information
+      - How do I change my account settings?
+      - I need to update my profile preferences
+      - Can you guide me on editing my account info?
+      - Help me change my profile details
+      - I’d like to make a few updates to my profile
+      - Can I correct my profile information?
+      - I need to add my new address to my profile
+      - How can I update my profile image?
+      - Can you help me edit my profile?
+      - I want to change my username
+      - How do I update my contact info in my profile?
+      - I’d like to remove old information from my profile
+      - I need to update my emergency contact details
+      - Where can I change my personal details?
+      - How do I modify my profile information?
+      - I want to replace my current profile picture
+      - I need to fix my profile data
+      - Show me how to edit my profile
+      - Can I refresh my profile info?
+      - I’d like to make some edits to my account information
+      - How do I update my phone number and email?
+      - I need to change my home address on my profile
+      - Let me edit my user profile
+      - How can I update my login details?
+      - I’d like to correct my birthday in my profile
+      - Where can I edit my profile settings?
+      - Help me modify my contact details in my profile
+      - I want to revise my saved profile data
+      - Can I change my profile background image?
+      - How can I reset my profile preferences?
+      - I want to adjust the information in my account profile
+      - Let me update my profile information
+      - Show me how to change my email and phone number in the profile
+      - I need to update my [address](address)
+      - Can you help me change my [contact_info](contact_info)?
+      - I want to edit my [personal information](personal_info)
+      - How do I update my [profile picture](profile_picture)?
+      - I’d like to make changes to my [username](username)
+      - Can I change my [email](contact_info)?
+      - I want to modify my [address](address)
+      - Help me update my [phone number](contact_info)
+      - I need to change some details in my [profile picture](profile_picture)
+      - I want to revise my [personal information](personal_info)
+      - How do I edit my [name](username)?
+      - I want to update my [emergency contact](contact_info)
+      - I’d like to update my [birthday](personal_info)
+      - I need to correct my [address](address) in my profile
+      - Can I update my [phone number](contact_info)?
+      - How do I change my [login details](username)?
+      - Let me edit my [user profile](personal_info)
+      - Can you help me edit my [profile picture](profile_picture)?
+      - I’d like to make some edits to my [account information](personal_info)
+      - I need to update my [contact info](contact_info)
+      - I’d like to correct my [birthday](personal_info)
+      - Where can I edit my [profile settings](personal_info)?
+      - Help me modify my [contact details](contact_info)
+      - I want to revise my [saved profile data](personal_info)
+      - How can I reset my [profile preferences](personal_info)?
+      - I want to adjust the information in my [account profile](personal_info)
+      - Show me how to change my [email](contact_info) and [phone number](contact_info) in the profile
+
+  - intent: help
+    examples: |
+      - I need help
+      - Can someone help me?
+      - Please assist me, I don't know how to do this
+      - I need support from the system
+      - help me please
+      - need assistance
+      - can you help?
+      - how does this work?
+      - show me how to
+      - guide me through this
+      - what should I do?
+      - not sure how to proceed
+      - need guidance
+      - confused about
+      - explain how to
+      - help with booking
+      - assistance needed
+      - walk me through
+      - show me the way
+      - I don't know what to do next
+      - I need some direction
+      - can you walk me through this process?
+      - I need help with searching for cabins
+      - can you explain this feature?
+      - what are the steps to complete this?
+      - I don't understand how this works
+      - I’m lost here, can you help?
+      - I need assistance to find my reservation
+      - I’m not sure how to book
+      - guide me to the booking page
+      - how do I proceed from here?
+      - I’m stuck at this step
+      - I need help with navigation
+      - help me understand the booking process
+      - where can I search for cabins?
+      - can you help me filter my results?
+      - how do I check my booking status?
+      - what’s the next step in the process?
+      - I don’t know how to check my booking
+      - where can I find reviews?
+      - how do I leave a review?
+      - I need assistance with reviews
+      - what services are available?
+      - how do I search for services?
+      - can you assist me with making a reservation?
+      - I need help with changing my reservation
+      - how do I find services near me?
+      - I need help searching for available cabins
+      - show me the available cabins
+      - how can I make a reservation for a cabin?
+      - can you show me available cabins for my dates?
+      - what are the steps to leave a review?
+      - I don't understand how to leave a review
+      - where can I write a review?
+      - I need assistance to search for services
+      - how do I book a cabin?
+      - help me find a cabin to book
+      - guide me to the services page
+      - how do I cancel my booking?
+      - I need help with my reservation
+      - can you assist me with checking out?
+      - what are the steps for checkout?
+      - I don't know where to go next
+      - can you explain the cabin booking process?
+      - how do I confirm my booking?
+      - I need to make a change to my reservation
+      - how do I edit my booking?
+      - explain how to update my booking
+      - where do I find my booking confirmation?
+      - I don't know how to book a cabin
+      - can you show me available dates?
+      - help me with booking a service
+      - how do I pay for my booking?
+      - how can I filter the cabin results?
+      - can you help me with the cabin search filters?
+      - explain how to choose a cabin
+      - how do I view available cabins?
+      - where can I see the details of a cabin?
+      - I need help reviewing my booking
+      - guide me on how to leave feedback
+      - how do I check my booking details?
+      - where can I find my booking information?
+      - what’s the process to view my reviews?
+      - can you show me my booking status?
+      - I need help finding a cabin for a specific date
+      - can you tell me how to cancel a service?
+      - help me change the dates for my cabin
+      - I need help adjusting my booking details
+      - can you walk me through booking a service?
+      - how do I find available services in my area?
+      - what’s the easiest way to search for cabins?
+      - help me search cabins by price range
+      - can you help me book a service for tomorrow?
+      - where can I see the cabin details?
+      - how do I check cabin availability?
+      - show me how to cancel my booking
+      - I need help with booking confirmation
+      - what happens after I book a cabin?
+      - guide me to the cabin details page
+      - explain how to sort cabins by price
+      - where can I see available rooms?
+      - I need help with booking a specific cabin
+      - how do I view booking options?
+      - show me how to book a service for my trip
+      - what are the steps to check out?
+      - how do I find more details on services?
+      - I need help reviewing my service booking
+      - how can I book multiple services at once?
+      - guide me through booking a cabin for a group
+      - how do I check my cabin reservations?
+      - I need help finding cabins with specific features
+      - explain how I can see my booking confirmation
+      - how do I see all reviews for a cabin?
+      - help me check cabin availability for my dates
+      - what do I need to do to make a reservation?
+      - where do I find reviews of cabins?
+      - can you assist me with looking up available cabins?
+
+
+  - intent: ask_hotel_address
+    examples: |
+      - Where is the hotel?
+      - What is the address of the hotel?
+      - Let me know where the hotel is located
+      - Does the hotel have a specific address?
+      - I need to know the hotel's address
+      - hotel location please
+      - what's your address?
+      - how do I get there?
+      - give me directions
+      - where are you located?
+      - hotel address
+      - show me the location
+      - what's the exact address?
+      - which area are you in?
+      - directions to hotel
+      - where can I find you?
+      - what's your location?
+      - address details please
+      - where exactly are you?
+      - map location
+      - Can you tell me the [hotel's address](ask_hotel_address)?
+      - Where is the [hotel located](ask_hotel_address)?
+      - Could you give me the [address of the hotel](ask_hotel_address)?
+      - What is the [location of the hotel](ask_hotel_address)?
+      - I need to know the [hotel address](ask_hotel_address)
+      - Please provide the [address for the hotel](ask_hotel_address)
+      - Do you know the [hotel’s location](ask_hotel_address)?
+      - Where exactly is this [hotel](ask_hotel_address) located?
+      - Can you give me directions to the [hotel](ask_hotel_address)?
+      - What’s the [exact address of the hotel](ask_hotel_address)?
+      - Can I have the [full address of the hotel](ask_hotel_address)?
+      - Where can I find the [hotel](ask_hotel_address)?
+      - How do I get to the [hotel](ask_hotel_address)?
+      - I’d like to know the [hotel's address](ask_hotel_address)
+      - Tell me where the [hotel](ask_hotel_address) is located
+      - Could I get the [address for the hotel](ask_hotel_address)?
+      - I need directions to the [hotel](ask_hotel_address)
+      - What’s the [street address of the hotel](ask_hotel_address)?
+      - I need the [location details of the hotel](ask_hotel_address)
+      - Please let me know the [address of the hotel](ask_hotel_address)
+      - Can you provide me with the [hotel address](ask_hotel_address)?
+      - How can I reach the [hotel's location](ask_hotel_address)?
+      - Where exactly is the [hotel situated](ask_hotel_address)?
+      - Tell me the [hotel address](ask_hotel_address)
+      - Is there an address for this [hotel](ask_hotel_address)?
+      - Give me the [directions to the hotel](ask_hotel_address)
+      - I’m looking for the [hotel’s address](ask_hotel_address)
+      - What’s the [exact location of the hotel](ask_hotel_address)?
+      - Where do I find the [hotel](ask_hotel_address)?
+      - Please give me the [address](ask_hotel_address) of the hotel
+      - What’s the nearest landmark to the [hotel](ask_hotel_address)?
+      - Could you tell me how to reach the [hotel](ask_hotel_address)?
+      - Where is this [hotel located](ask_hotel_address)?
+      - I’d like to get directions to the [hotel](ask_hotel_address)
+      - Tell me how to find the [hotel](ask_hotel_address)
+      - What’s the easiest way to reach the [hotel](ask_hotel_address)?
+      - Where exactly is your [hotel situated](ask_hotel_address)?
+      - How far is the [hotel](ask_hotel_address) from the city center?
+      - Can you give me the [hotel's address](ask_hotel_address) on a map?
+      - Where is the entrance to the [hotel](ask_hotel_address)?
+      - I’d like to know the [address and directions to the hotel](ask_hotel_address)
+      - Do you have the [hotel's address](ask_hotel_address)?
+      - Where is this [hotel](ask_hotel_address) located in the city?
+      - Could you provide the [full address of this hotel](ask_hotel_address)?
+      - I need directions to reach the [hotel](ask_hotel_address) by car
+      - How can I find the way to the [hotel](ask_hotel_address)?
+      - What’s the [best route to the hotel](ask_hotel_address)?
+      - Where do I go to reach the [hotel](ask_hotel_address)?
+      - Could you assist me with the [hotel’s location](ask_hotel_address)?
+      - How far is the [hotel](ask_hotel_address) from the main street?
+
+  - intent: ask_hotel_contact
+    examples: |
+      - How can I contact the hotel?
+      - Does the hotel have a phone number?
+      - What is the hotel's contact information?
+      - I need the hotel's email address
+      - Give me the contact details for the hotel
+      - contact information please
+      - phone number?
+      - email address?
+      - how to reach you?
+      - contact details
+      - what's your number?
+      - emergency contact
+      - hotel telephone
+      - contact support
+      - ways to contact
+      - direct line number
+      - front desk contact
+      - reception number
+      - management contact
+      - helpdesk number
+      - Can you give me the [hotel's contact number](ask_hotel_contact)?
+      - What is the [contact information](ask_hotel_contact) for the hotel?
+      - I need the [phone number of the hotel](ask_hotel_contact)
+      - Could I have the [hotel’s contact details](ask_hotel_contact)?
+      - How do I reach the [hotel by phone](ask_hotel_contact)?
+      - Give me the [contact info](ask_hotel_contact) for the hotel
+      - Is there a [phone number](ask_hotel_contact) for the hotel?
+      - What’s the best way to contact the [hotel](ask_hotel_contact)?
+      - Could you give me the [contact number](ask_hotel_contact) for the hotel?
+      - Can I have the [hotel’s phone number](ask_hotel_contact)?
+      - Please provide the [hotel's contact information](ask_hotel_contact)
+      - Do you have the [hotel’s email address](ask_hotel_contact)?
+      - Where can I find the [hotel's contact info](ask_hotel_contact)?
+      - Can you tell me the [hotel’s contact details](ask_hotel_contact)?
+      - I’d like to get in touch with the [hotel](ask_hotel_contact)
+      - I need a way to contact the [hotel](ask_hotel_contact)
+      - Can you provide the [hotel’s phone contact](ask_hotel_contact)?
+      - Is there a [number to call the hotel](ask_hotel_contact)?
+      - How can I [reach out to the hotel](ask_hotel_contact)?
+      - Could you send me the [hotel's contact details](ask_hotel_contact)?
+      - Where can I get the [contact number for the hotel](ask_hotel_contact)?
+      - What’s the [hotel’s telephone number](ask_hotel_contact)?
+      - Is there an email or [phone contact for the hotel](ask_hotel_contact)?
+      - I’d like to get the [hotel’s contact number](ask_hotel_contact)
+      - Do you have a way to [contact the hotel](ask_hotel_contact)?
+      - I need the [hotel's phone number](ask_hotel_contact) to confirm my booking
+      - Could I have the [hotel's contact information](ask_hotel_contact) in case of an emergency?
+      - What’s the [email address of the hotel](ask_hotel_contact)?
+      - Could you tell me how to get in touch with the [hotel](ask_hotel_contact)?
+      - How do I contact the [hotel management](ask_hotel_contact)?
+      - Can I get the [hotel’s main office number](ask_hotel_contact)?
+      - Do you have the [contact phone for the hotel](ask_hotel_contact)?
+      - Please share the [hotel’s telephone contact](ask_hotel_contact)
+      - What is the best [contact information](ask_hotel_contact) for the hotel?
+      - I need to speak to the [hotel staff](ask_hotel_contact)
+      - Can you give me an [email or phone number](ask_hotel_contact) for the hotel?
+      - How do I call the [hotel reception](ask_hotel_contact)?
+      - Is there a [24-hour contact for the hotel](ask_hotel_contact)?
+      - Where can I reach the [hotel manager](ask_hotel_contact)?
+      - Do you have a [direct contact number](ask_hotel_contact) for the hotel?
+      - How do I reach [hotel customer service](ask_hotel_contact)?
+      - Can I get the [email contact](ask_hotel_contact) for the hotel?
+      - I’d like the [hotel’s main contact number](ask_hotel_contact)
+      - Do you have the [hotel’s official contact](ask_hotel_contact)?
+      - How do I connect with the [hotel’s front desk](ask_hotel_contact)?
+      - Where can I find the [hotel’s contact phone number](ask_hotel_contact)?
+      - What’s the [contact email for the hotel](ask_hotel_contact)?
+      - Can I get a [contact number for the hotel](ask_hotel_contact)?
+
+  - intent: ask_hotel_facilities
+    examples: |
+      - What facilities does the hotel have?
+      - Is there a swimming pool here?
+      - Does the hotel have a restaurant?
+      - Is there a gym at the hotel?
+      - What amenities does the hotel include?
+      - hotel amenities
+      - available facilities
+      - what's included?
+      - facility list
+      - hotel features
+      - what do you offer?
+      - recreational facilities
+      - business facilities
+      - spa facilities
+      - sports facilities
+      - entertainment options
+      - wellness center?
+      - meeting rooms?
+      - banquet facilities?
+      - special amenities
+      - What facilities are available at the hotel?
+      - Can you tell me about the hotel amenities?
+      - Does the hotel offer a swimming pool?
+      - What kind of facilities does the hotel provide?
+      - Is there a gym at the hotel?
+      - Are there any additional facilities at the hotel?
+      - Do you have spa services?
+      - Tell me about the amenities in the hotel
+      - What recreational facilities does the hotel have?
+      - Does the hotel provide Wi-Fi?
+      - Is there free parking at the hotel?
+      - Does the hotel have a fitness center?
+      - What are the available facilities at the hotel?
+      - Can you list the amenities the hotel offers?
+      - Is there a bar or lounge area in the hotel?
+      - Do you offer room service?
+      - Are there meeting or conference rooms available?
+      - Does the hotel include breakfast in the stay?
+      - What services and facilities are included with my booking?
+      - Are there any family-friendly facilities at the hotel?
+      - Does the hotel have a rooftop pool?
+      - Are laundry services available in the hotel?
+      - Is there a restaurant on site?
+      - Does the hotel provide airport shuttle service?
+      - Do you have any child-friendly amenities?
+      - Is there a business center in the hotel?
+      - What kind of entertainment options does the hotel offer?
+      - Are pets allowed in the hotel rooms?
+      - Can I use the hotel’s sauna or spa?
+      - What type of facilities are there for relaxation?
+      - Does the hotel have a Jacuzzi?
+      - Is there a place to store luggage in the hotel?
+      - Are there any wheelchair-accessible facilities?
+      - Can I get an overview of the hotel facilities?
+      - Does the hotel offer a private beach?
+      - Are there any sports facilities at the hotel?
+      - Is there an indoor or outdoor pool?
+      - Do you provide bicycles for guests?
+      - Are there cooking facilities in the rooms?
+      - Can you tell me about the hotel’s pet policy?
+      - Does the hotel offer a kids' play area?
+      - What type of transport services are provided by the hotel?
+      - Are there any free activities for guests?
+      - Does the hotel provide toiletries and towels?
+      - Is breakfast included or available at the hotel?
+      - Are there any special amenities for couples?
+      - Can you give me details about the hotel gym?
+      - Do the rooms come with a mini-bar?
+      - Is there a spa or wellness center at the hotel?
+      - Are there any eco-friendly amenities available?
+      - What facilities are included in the price of my stay?
+
+  - intent: ask_checkin_checkout_time
+    examples: |
+      - What time is check-in at the hotel?
+      - What time do I need to check out?
+      - When can I check in?
+      - What is the check-out time?
+      - What are the check-in and check-out times?
+      - check in hours
+      - checkout deadline
+      - latest check out time
+      - early check in possible?
+      - late checkout available?
+      - standard check in time
+      - when should I arrive?
+      - when must I leave?
+      - checking in time
+      - checking out time
+      - arrival time
+      - departure time
+      - room availability time
+      - latest check in
+      - earliest check in
+      - What time is check-in?
+      - When can I check in?
+      - What are the check-in and check-out times?
+      - Can you tell me the check-in time?
+      - When do I need to check out?
+      - What time is check-out?
+      - When does check-in start?
+      - Until what time can I check in?
+      - Is early check-in available?
+      - Can I check in early?
+      - Can I do a late check-out?
+      - What is the latest time for check-out?
+      - Are there options for late check-out?
+      - When should I check out by?
+      - How early can I check in?
+      - Is there a fee for early check-in?
+      - What’s the earliest check-in time?
+      - What’s the latest I can check out?
+      - Do you offer late check-out?
+      - Is there an extra charge for late check-out?
+      - What are the standard check-in hours?
+      - Are check-in and check-out times flexible?
+      - Can I get an early check-in?
+      - How late can I check out?
+      - Are there any charges for early or late check-in?
+      - What is the usual check-out time?
+      - Do you allow early arrivals?
+      - Is it possible to extend my check-out time?
+      - Can you tell me about the hotel’s check-in policy?
+      - When is the check-out deadline?
+      - If I arrive late, can I still check in?
+      - How does late check-out work?
+      - Are there any restrictions on check-in times?
+      - Can I check in before noon?
+      - Do you have flexible check-in hours?
+      - Are there check-in options after midnight?
+      - Does the hotel allow for late arrivals?
+      - Will I be charged if I check out late?
+      - Is it possible to check out later than usual?
+      - What happens if I check out late?
+      - Is early morning check-in allowed?
+      - Can I arrive and check in during the night?
+      - When does the check-out period end?
+      - Will I be able to check in late?
+      - What time should I plan to check out?
+      - Can I extend my check-in time?
+      - What’s the policy for early check-outs?
+      - When is the earliest I can check out?
+      - If I arrive early, can I access my room?
+
+  - intent: ask_hotel_policies
+    examples: |
+      - What is the cancellation policy?
+      - Does the hotel allow pets?
+      - Are there any special rules for staying at the hotel?
+      - Tell me about the payment policy
+      - What are the hotel's policies?
+      - hotel rules
+      - pet policy
+      - smoking policy
+      - refund policy
+      - booking policy
+      - house rules
+      - hotel regulations
+      - policy information
+      - terms and conditions
+      - payment rules
+      - cancellation rules
+      - check-in policies
+      - guest policies
+      - booking terms
+      - policy details
+      - What are the hotel policies?
+      - Can you explain the hotel's [cancellation](policy_type) policy?
+      - Are there any specific rules for [check-in](policy_type)?
+      - How does the [refund](policy_type) policy work?
+      - Is there a [late check-out](policy_type) policy?
+      - What is your [reservation](policy_type) policy?
+      - How does your [deposit](policy_type) system work?
+      - What is the [cancellation](policy_type) deadline?
+      - Tell me about the hotel's [refund](policy_type) conditions
+      - What’s your policy on [check-in times](policy_type)?
+      - Can I get a refund for a [late cancellation](policy_type)?
+      - What's the policy on [early check-in](policy_type)?
+      - What is your policy on [security deposits](policy_type)?
+      - What is your [check-out time](policy_type)?
+      - What’s your policy on [refunds](policy_type) for no-shows?
+      - Are there additional charges for [late check-out](policy_type)?
+      - Are there fees for [canceling](policy_type) my reservation?
+      - What happens if I [leave early](policy_type)?
+      - Can I book a room without a [deposit](policy_type)?
+      - Are there policies for [non-refundable bookings](policy_type)?
+      - What’s the refund policy for [last-minute cancellations](policy_type)?
+      - Is there a policy for [extending stays](policy_type)?
+      - What is the policy for [modifying a booking](policy_type)?
+      - Do you have a policy on [children](policy_type) staying for free?
+      - What’s your policy for [early departures](policy_type)?
+      - Can I pay at check-out or do I need to [prepay](policy_type)?
+      - Are there any [age restrictions](policy_type) for guests?
+      - Is there a policy for [third-party bookings](policy_type)?
+      - What’s the policy for [long-term stays](policy_type)?
+      - Do you allow [service animals](policy_type)?
+      - Are there any restrictions on [smoking](policy_type)?
+      - What are the hotel’s policies on [noise](policy_type)?
+      - Is there a policy for [bringing alcohol](policy_type) to the hotel?
+      - Are there any rules about [parking](policy_type)?
+      - Can I bring [outside food](policy_type) to the room?
+      - Do you have policies for [lost and found items](policy_type)?
+      - Is there a charge for [damages](policy_type) to the room?
+      - What are the policies for [early check-out](policy_type)?
+      - Are there specific rules for [using the pool](policy_type)?
+      - Do you have a policy on [late arrivals](policy_type)?
+      - Can I check in if I arrive [early morning](policy_type)?
+      - Is there a fee for [extra guests](policy_type) in the room?
+      - What is the hotel’s [privacy policy](policy_type)?
+      - What happens if I [lose my room key](policy_type)?
+      - Are there policies on [room cleanliness](policy_type)?
+      - Can I request [special arrangements](policy_type)?
+      - Are there rules for [using the gym](policy_type)?
+      - What’s the policy for [bringing pets](policy_type)?
+      - Are there rules about [decorating rooms](policy_type)?
+      - Do you allow [early breakfasts](policy_type) or room service?
+      - Are there restrictions on [checkout extensions](policy_type)?
+      - What are the policies for [using the Wi-Fi](policy_type)?
+      - Do you have rules for [visitors](policy_type) to guest rooms?
+      - Are there charges for [additional towels](policy_type)?
+      - Can I request a [room change](policy_type) after check-in?
+
+
+  - intent: faq_payment_methods
+    examples: |
+      - What payment methods does the hotel accept?
+      - Can I pay by credit card?
+      - Is cash payment accepted?
+      - What are the payment options here?
+      - Can I pay using an e-wallet?
+      - accepted payments
+      - payment types
+      - how can I pay?
+      - payment methods available
+      - digital payment options
+      - do you accept cards?
+      - mobile payment possible?
+      - wire transfer accepted?
+      - online payment options
+      - payment process
+      - bank transfer possible?
+      - payment information
+      - ways to pay
+      - acceptable payment
+      - payment details
+      - Do you accept [credit cards](payment_method)?
+      - Is [cash](payment_method) payment accepted at the hotel?
+      - Can I pay with [PayPal](payment_method)?
+      - Do you accept [debit cards](payment_method)?
+      - Can I use [Apple Pay](payment_method) for my booking?
+      - Do you accept [Google Pay](payment_method)?
+      - What forms of payment, like [bank transfer](payment_method), are accepted?
+      - Is [cryptocurrency](payment_method) payment possible?
+      - Can I use a [prepaid card](payment_method) for payment?
+      - Do you accept [wire transfers](payment_method)?
+      - Can I pay using a [virtual credit card](payment_method)?
+      - Is [American Express](payment_method) accepted?
+      - What payment methods do you accept?
+      - Can I pay with a [credit card](payment_method)?
+      - Is [cash](payment_method) payment accepted at the hotel?
+      - Do you take [debit cards](payment_method)?
+      - Can I pay using [mobile payment apps](payment_method)?
+      - Are [credit cards](payment_method) accepted?
+      - Can I pay in [installments](payment_option)?
+      - Do you accept payments through [PayPal](payment_method)?
+      - What forms of payment are available?
+      - Do you accept [bank transfers](payment_method)?
+      - Is it possible to pay with a [digital wallet](payment_method)?
+      - Are [checks](payment_method) accepted as payment?
+      - Can I pay using [Apple Pay](payment_method)?
+      - Do you accept [Google Pay](payment_method)?
+      - Can I use a [prepaid card](payment_method) for payment?
+      - What are the available payment options?
+      - Is it possible to pay upon [arrival](payment_option)?
+      - Do you require a [deposit](payment_option) for payment?
+      - Can I split the payment between [cards](payment_method)?
+      - Do you accept [cryptocurrency](payment_method)?
+      - What types of [cards](payment_method) do you accept?
+      - Can I pay with [American Express](payment_method)?
+      - Is [Mastercard](payment_method) accepted for payment?
+      - Do you accept [Visa cards](payment_method)?
+      - Are [international cards](payment_method) accepted?
+      - Do you have a [payment plan](payment_option) option?
+      - Can I use a [traveler's check](payment_method)?
+      - Is [online payment](payment_option) available?
+      - Can I pay the full amount in [advance](payment_option)?
+      - Do you accept payment by [QR code](payment_method)?
+      - Can I pay via [bank transfer](payment_method) before arrival?
+      - Do you accept [gift cards](payment_method)?
+      - Is there an option to pay in [installments](payment_option)?
+      - Can I use my [corporate card](payment_method)?
+      - Do you accept [cash payments](payment_method) at check-in?
+      - Is it possible to pay with [foreign currency](payment_method)?
+      - Can I pay part in [cash](payment_method) and part by [card](payment_method)?
+      - Do you accept [wire transfers](payment_method)?
+      - Is there a fee for using a [credit card](payment_method)?
+      - Can I pay when I [check out](payment_option)?
+      - Are [contactless payments](payment_method) allowed?
+      - Can I pay with a [virtual credit card](payment_method)?
+      - Do you accept [Discover cards](payment_method)?
+      - Is payment through an [online portal](payment_option) available?
+      - Can I pay in my [local currency](payment_method)?
+      - What [currencies](payment_method) do you accept for payment?
+      - Do you offer a [payment link](payment_option) for remote payment?
+      - Can I pay through a [third-party website](payment_option)?
+      - Are any discounts available for certain [payment types](payment_method)?
+      - Can I pay in [advance](payment_option) for my stay?
+
+  - intent: faq_discount_offers
+    examples: |
+      - Does the hotel have any promotions?
+      - Are there any discounts available?
+      - Are there any current offers?
+      - I want to know about the deals
+      - Is there a discount for loyal customers?
+      - current promotions
+      - special offers
+      - available deals
+      - discount rates
+      - promotional offers
+      - seasonal discounts
+      - package deals
+      - current deals
+      - special rates
+      - loyalty discounts
+      - group discounts
+      - corporate rates
+      - holiday offers
+      - weekend deals
+      - promotional codes
+      - Are there any [discounts](discount_type) available for long-term stays?
+      - Do you have any [seasonal offers](discount_type)?
+      - Is there a [student discount](discount_type) available?
+      - Do you offer any [holiday discounts](discount_type)?
+      - Are there any [special offers](discount_type) right now?
+      - Can I get a [first-time booking discount](discount_type)?
+      - Is there a [discount](discount_type) for booking multiple rooms?
+      - Do you provide [corporate discounts](discount_type)?
+      - Can I get a [military discount](discount_type)?
+      - Do you offer any [early bird discounts](discount_type)?
+      - Are there [last-minute deals](discount_type) available?
+      - Do you have [referral discounts](discount_type) for friends?
+      - Is there a [membership discount](discount_type)?
+      - Do you offer any discounts for [groups](discount_type)?
+      - Can I get a discount if I stay over a [week](discount_type)?
+      - Are there any promotions for [returning guests](discount_type)?
+      - Is there a [senior citizen discount](discount_type) available?
+      - Do you offer any [family discounts](discount_type)?
+      - Are there any discounts for [students](discount_type)?
+      - Is there a [weekend discount](discount_type) available?
+      - Do you provide [anniversary specials](discount_type)?
+      - Are there any discounts if I book in [advance](discount_type)?
+      - Do you have a [holiday special](discount_type) going on?
+      - Is there a discount for booking during [off-peak seasons](discount_type)?
+      - Can I get a [birthday discount](discount_type) if I book on my birthday?
+      - Are there discounts for [frequent visitors](discount_type)?
+      - Do you offer [package deals](discount_type)?
+      - Are there any current [promotions](discount_type)?
+      - Do you have a [long-term stay discount](discount_type)?
+      - Is there any discount for booking directly through your website?
+      - Are there any [student offers](discount_type) right now?
+      - Do you provide any discounts for using certain payment methods?
+      - Are there discounts available for [business stays](discount_type)?
+      - Do you have any discounts for booking during [festivals](discount_type)?
+      - Is there a discount on [extended stays](discount_type)?
+      - Do you offer any special rates for [weekend bookings](discount_type)?
+      - Are there discounts for [large bookings](discount_type)?
+      - Do you offer any [package discounts](discount_type) for family stays?
+      - Are there any discounts on [holiday packages](discount_type)?
+      - Is there a [child discount](discount_type) available?
+      - Do you have any [student specials](discount_type) currently?
+      - Is there a [group discount](discount_type) for large groups?
+      - Can I get a [couple's discount](discount_type) on my booking?
+      - Are there [bonus points](discount_type) or rewards for frequent bookings?
+      - Is there a discount for [early booking](discount_type) if I book months in advance?
+      - Are there any [VIP offers](discount_type) for regular guests?
+      - Do you have a discount for booking with a [corporate account](discount_type)?
+      - Are there any current [promotional rates](discount_type)?
+      - Is there a special offer for [honeymoon stays](discount_type)?
+
+
+  - intent: faq_late_checkin
+    examples: |
+      - Can I check in late?
+      - Can I check in after midnight?
+      - Does the hotel allow late check-ins?
+      - Will there be any issues if I arrive late?
+      - Do I need to inform you in advance for a late check-in?
+      - late arrival possible?
+      - midnight check-in
+      - after hours check-in
+      - late night arrival
+      - check-in after hours
+      - arrival after midnight
+      - late check-in policy
+      - night check-in
+      - evening arrival
+      - late arrival procedure
+      - check-in time flexibility
+      - latest check-in time
+      - after-hours arrival
+      - late registration
+      - night arrival possible
+      - What is your policy on [late check-in](checkin_time)?
+      - Can I [check in late](checkin_time)?
+      - Is it possible to check in after [midnight](checkin_time)?
+      - What time is the latest I can check in?
+      - Do you allow [late arrivals](checkin_time)?
+      - Can I check in later than the usual check-in time?
+      - Is there a [late check-in fee](checkin_time)?
+      - Can I still check in if I arrive after the standard check-in time?
+      - What time do you stop [check-in](checkin_time)?
+      - If I arrive late, will my room be [held](checkin_time)?
+      - Can I request a [late check-in](checkin_time)?
+      - Is [early check-out](checkin_time) available if I check in late?
+      - What happens if I arrive after [closing hours](checkin_time)?
+      - Do you have any [accommodations](checkin_time) for late check-ins?
+      - Can I [arrive late](checkin_time) if I have a reservation?
+      - Will I be charged extra if I [check in late](checkin_time)?
+      - Is there a [time limit](checkin_time) for check-in at your hotel?
+      - How late can I check in before my booking is canceled?
+      - Do you offer [late-night check-in](checkin_time)?
+      - Is it OK to [check in after 11 PM](checkin_time)?
+      - What happens if I can't make it by the normal check-in time?
+      - Can I [arrive at any time](checkin_time) if I let you know in advance?
+      - Do you charge for [late check-ins](checkin_time)?
+      - Can I [arrange a late check-in](checkin_time) if my flight is delayed?
+      - Can someone assist me if I need a [late check-in](checkin_time)?
+      - Is there a [time window](checkin_time) for check-in at your hotel?
+      - How late is the [check-in desk](checkin_time) open?
+      - Can I [check in after hours](checkin_time) if I notify you?
+      - Do you have [24-hour check-in](checkin_time)?
+      - Is there any [special arrangement](checkin_time) for late check-ins?
+      - Can I still [check in after 10 PM](checkin_time)?
+      - What is considered a [late arrival](checkin_time)?
+      - Is there an additional cost for [late check-in](checkin_time)?
+
+  - intent: make_complaint
+    examples: |
+      - I want to complain about the room service
+      - Who can I contact to report a bad experience?
+      - I am not satisfied with the apartment
+      - I want to report an issue with the room cleanliness
+      - How can I file a complaint?
+      - raise complaint
+      - submit complaint
+      - service complaint
+      - report problem
+      - register complaint
+      - make a complaint
+      - complaint procedure
+      - report issue
+      - raise concern
+      - file grievance
+      - report dissatisfaction
+      - lodge complaint
+      - express concern
+      - report bad service
+      - complain about service
+      - I would like to make a [complaint](issue).
+      - I had a terrible experience and want to [file a complaint](issue).
+      - The service was awful, can I make a [complaint](issue)?
+      - I’m not happy with my stay and need to [make a complaint](issue).
+      - I want to [report an issue](issue) with my room.
+      - I’d like to complain about the [cleanliness](issue) of my room.
+      - My room was not ready when I arrived. I want to [file a complaint](issue).
+      - There’s an issue with the [air conditioning](issue) in my room.
+      - The staff was rude, and I’d like to [complain](issue).
+      - I had an issue with my [booking](issue) that needs to be addressed.
+      - My room wasn't cleaned properly. I’d like to [make a complaint](issue).
+      - I didn’t get the room I reserved. Can I [file a complaint](issue)?
+      - I want to complain about the [noise](issue) in my room.
+      - The [Wi-Fi](issue) wasn't working properly, and I need to complain.
+      - I was charged for something I didn’t use. I want to [complain](issue).
+      - The bathroom was not as expected. Can I [file a complaint](issue)?
+      - The food quality was poor, and I want to [make a complaint](issue).
+      - The staff was not helpful during my stay. I need to [file a complaint](issue).
+      - The heating system in my room is not working. I want to [complain](issue).
+      - My reservation was lost, and I need to [report an issue](issue).
+      - I didn’t get the service I was promised. Can I [file a complaint](issue)?
+      - There was a [problem](issue) with the check-in process.
+      - The elevator is broken, and I’d like to [make a complaint](issue).
+      - I am unhappy with the [service](issue) at your hotel.
+      - My room smelled bad, and I want to [complain](issue).
+      - The location of my room was inconvenient. I want to [make a complaint](issue).
+      - I wasn’t informed about the [hotel policy](issue) beforehand.
+      - The parking situation was terrible, I’d like to [file a complaint](issue).
+      - I wasn’t happy with the [facilities](issue) provided in my room.
+      - There was a mix-up with my [payment](issue), and I need to complain.
+      - I am dissatisfied with the [check-out process](issue).
+      - I wasn’t able to [use the amenities](issue) as advertised.
+      - There was a [problem](issue) with the room service.
+      - I was overcharged for the [extras](issue) I didn’t request.
+      - I was expecting better [customer service](issue).
+      - The staff didn’t follow my special request. I’d like to [file a complaint](issue).
+      - There was no [hot water](issue) in my room, and I want to complain.
+      - The noise from the hallway was disturbing. I want to [complain](issue).
+      - I want to make a complaint about the [security](issue) at the hotel.
+      - The hotel did not meet my [expectations](issue).
+      - My request for [early check-in](issue) was not honored, and I need to complain.
+      - The air conditioning in my room wasn’t working properly. I want to [make a complaint](issue).
+      - I was charged for [extra nights](issue) that I did not stay.
+      - I want to complain about the [quality of food](issue) at your restaurant.
+
+  # Cải thiện khả năng hiểu và nhận diện
+  # Regex Features để nhận diện mẫu
+
+  # Ví dụ: example@email.com, user.name+tag@domain.org
+  # Ví dụ: +1 123-456-7890, 123.456.7890, 123-456-7890
+  - regex: contact_info
+    # Nhận diện địa chỉ email và số điện thoại, Email: ví dụ như example@email.com, Số điện thoại: ví dụ như +1 123-456-7890
+    examples: |
+      - [A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}
+      - (\+\d{1,3}[\s.-])?\d{3}[\s.-]\d{3}[\s.-]\d{4}
+
+  # Ví dụ: 12-05-2023, 2023/05/12, # Ngày tháng với tên tháng (ví dụ: May 12th, 2023)
+  - regex: date
+    # Nhận diện ngày tháng trong nhiều định dạng
+    examples: |
+      - \d{1,2}[-/]\d{1,2}[-/]\d{4}
+      - \d{4}[-/]\d{1,2}[-/]\d{1,2}
+      - \d{1,2}[-/]\d{1,2}[-/]\d{4}
+      - (?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4}
+
+  # Ví dụ: $100 và 100, \d+:50, 100, 200, 100 USD, $1,000 hoặc $100.50, # Giá tiền với đơn vị VND hoặc USD, # Khoảng giá (ví dụ: under $50, about $100)
+  - regex: price
+    # Nhận diện giá tiền (USD/VND)
+    examples: |
+      - [under \$?\d+](price)
+      - [below \$?\d+](price)
+      - [under \d+ USD](price)
+      - \$\d+(?:,\d{3})*(?:\.\d{2})?
+      - \d+(?:,\d{3})*(?:\.\d{2})?\s*(?:USD|VND)
+      - (?:under|about|around|approximately)\s*\$?\d+
+
+  - regex: occupancy
+    # Nhận diện thông tin về số người hoặc kiểu phòng (số người, nhóm, gia đình, cặp đôi)
+    examples: |
+      - \d+ people
+      - family gatherings
+      - team retreats
+      - couples
+      - relaxation
+      - (?:\d+)\s*(?:person|people|adult|adults|guest|guests)
+      - (?:single|double|triple|quad)\s*occupancy
+      - up\s*to\s*(?:\d+)\s*(?:person|people|guest|guests)
+
+  - regex: room_size
+    # Nhận diện kích thước phòng (m² hoặc feet vuông) # Kích thước phòng (ví dụ: 25 m², 300 sq.ft) # Kích thước phòng với chiều dài x chiều rộng (ví dụ: 20x30 m²)
+    examples: |
+      - \d+(?:\.\d+)?\s*(?:m²|sq\.?\s*ft|square\s*feet|square\s*meters)
+      - (?:\d+)(?:\s*x\s*\d+)?\s*(?:m²|sq\.?\s*ft)
+
+  - regex: rating
+    # Nhận diện xếp hạng sao (từ 1 đến 5 sao)   # Ví dụ: 4 stars, 5 star rating   # Ví dụ: rated 4.5
+    examples: |
+      - [1-5](?:\.\d)?\s*(?:star|stars)
+      - (?:rated|rating)\s*[1-5](?:\.\d)?
+      - [1-5](?:\.\d)?/5  # Ví dụ: 4.5/5
+
+  - regex: check_in
+    # Nhận diện thời gian/check-in (kèm theo giờ cụ thể)   # Ví dụ: check-in at 2:00 PM, arrival time at 3 PM   # Ví dụ: after 4:00 PM
+    examples: |
+      - (?:check[- ]?in|arrival)\s*(?:time|date)?\s*(?:at|:)?\s*\d{1,2}(?::\d{2})?\s*(?:am|pm|AM|PM)?
+      - after\s*\d{1,2}(?::\d{2})?\s*(?:am|pm|AM|PM)
+
+  - regex: check_out
+    # Nhận diện thời gian/check-out (kèm theo giờ cụ thể)   # Ví dụ: check-out at 11:00 AM, departure time at 10 AM   # Ví dụ: before 12:00 PM
+    examples: |
+      - (?:check[- ]?out|departure)\s*(?:time|date)?\s*(?:at|:)?\s*\d{1,2}(?::\d{2})?\s*(?:am|pm|AM|PM)?
+      - before\s*\d{1,2}(?::\d{2})?\s*(?:am|pm|AM|PM)
+
+  - regex: address
+    # Nhận diện địa chỉ (có thể chứa số nhà và tên đường)   # Ví dụ: 123 Main St, 456 Elm Rd
+    examples: |
+      - \d{1,5}\s\w+(\s\w+)*
+
+
+# Synonyms
+synonyms:
+  review:
+    - feedback
+    - comment
+    - rating
+    - opinion
+    - star rating
+    - testimonial
+    - evaluation
+  rating:
+    - rate
+    - score
+    - evaluation
+    - star rating
+  stay:
+    - vacation
+    - trip
+    - visit
+    - accommodation
+    - holiday
+    - last-minute
+    - long-term stay
+  place:
+    - accommodation
+    - lodging
+    - living space
+    - property
+    - establishment
+    - premises
+  service:
+    - room service
+    - housekeeping
+    - concierge
+    - reception
+    - front desk
+    - customer service
+  check_out:
+    - departure
+    - check out
+    - leaving
+    - sign out
+  check_in:
+    - arrival
+    - check in time
+    - arrival time
+    - registration time
+    - sign in
+  guest:
+    - guests
+    - visitors
+    - people
+
+    # Lookup Tables cho các từ khóa phổ biến
+    - lookup: location
+      examples: |
+        - beach
+        - city center
+        - downtown
+        - forest
+        - mountain
+        - river
+        - countryside
+        - nature
+        - tourist spots
+        - public transport
+        - near local attractions
+        - lakeside
+        - harbor
+        - seaside
+
+    - lookup: room_type
+      examples: |
+        - studio
+        - apartment
+        - suite
+        - penthouse
+        - duplex
+        - loft
+        - single room
+        - double room
+        - twin room
+        - family room
+        - presidential suite
+        - 2-bedroom
+        - studio
+        - family
+        - luxury
+        - penthouse
+        - vacation
+        - private
+        - spacious
+        - secluded
+        - cozy
+        - rustic
+        - minimalist
+        - deluxe
+        - suite
+        - bungalow
+        - villa
+        - glamping
+        - budget
+        - exclusive
+        - executive suite
+        - basic
+        - romantic
+        - single room
+        - deluxe room
+        - executive room
+        - family room
+        - presidential suite
+
+
+
+    - lookup: payment_methods
+      examples: |
+        - cash
+        - credit card
+        - debit card
+        - visa
+        - mastercard
+        - paypal
+        - bank transfer
+        - mobile payment
+        - e-wallet
+        - cryptocurrency
+
+    - lookup: service
+      examples: |
+        - spa
+        - laundry
+        - gym
+        - swimming pool
+        - dining options
+        - babysitting
+        - airport transfer
+        - concierge
+        - room service
+        - massage
+        - car rental
+        - Wi-Fi
+        - parking
+        - event spaces
+        - conference room
+        - guided tour
+        - business center
+        - bar
+        - pet-friendly
+        - bike rentals
+        - laundry and dry cleaning
+        - child care
+        - fitness center
+        - courtesy shuttles
+        - daily housekeeping
+        - 24-hour front desk
+        - valet parking
+        - sauna
+        - air conditioning
+        - wake-up call
+        - jacuzzi
+        - meeting rooms
+        - library
+        - snack bars
+        - tennis court
+        - karaoke rooms
+        - guided hiking
+        - on-site restaurant
+        - extra pillows
+        - gift shop
+        - ATM
+        - safe deposit box
+        - conference facilities
+        - golf cart
+        - personal trainer
+        - 24-hour security
+        - cooking classes
+        - tourist information desk
+        - family-friendly
+        - eco-friendly
+        - fireplace
+        - private dining
+        - yoga class
+        - art classes
+        - live music
+        - game room
+        - spa packages
+        - private chef
+        - beachfront cabanas
+        - hair salon
+        - laundromat
+        - dog walking
+        - campfire facilities
+        - late checkout
+        - playground
+        - ice skating rink
+        - canoe rentals
+        - fishing
+        - horseback riding
+        - wine tasting
+        - nightlife
+        - personalized tour guides
+        - car with driver
+        - weekly events
+        - wheelchair assistance
+        - quiet room
+        - electric vehicle charging
+        - surfboard rentals
+        - private boat rentals
+        - snorkeling kit
+        - on-site activities
+        - night tours
+        - self-service laundry
+        - extra towel
+        - sun deck
+        - airport shuttle
+        - soundproof rooms
+        - walking tours
+        - beach access
+        - premium Wi-Fi
+        - guided city tours
+        - private spa session
+        - tennis lessons
+        - juice bar
+        - fire pits
+        - courtesy phone
+        - tailored packages
+
+    - lookup: contact_info
+      examples: |
+        - email
+        - phone number
+        - contact info
+        - emergency contact
+        - contact information
+
+
+    - lookup: personal_info
+      examples: |
+        - personal information
+        - personal infor
+        - infor
+        - information
+        - profile details
+        - user data
+        - account info
+        - personal data
+
+    - lookup: profile_picture
+      examples: |
+        - profile picture
+        - profile image
+        - avatar
+        - user photo
+
+    - lookup: username
+      examples: |
+        - username
+        - account name
+        - login ID
+        - user ID
+
+    - lookup: name
+      examples: |
+        - name
+        - full name
+        - first name
+        - last name
+
+
+lookup_tables:
+  - status:
+      - confirmed
+      - pending
+      - rejected
+      - approved
+      - unconfirmed
+      - check-in
+      - check-out
+      - available
+      - booked
+      - cancelled
+      - completed
+      - delayed
+      - on hold
+  - place:
+      - hotel
+      - room
+      - cabin
+      - apartment
+      - pool
+      - restaurant
+
+  - ask_hotel_address:
+      - Address
+      - Hotel address
+      - Location
+      - Directions
+      - Map location
+      - Exact address
+      - Full address
+      - Hotel’s address
+      - Street address
+      - Hotel's location
+      - Hotel address details
+      - Find hotel
+      - Reach hotel
+      - Hotel situated
+      - Hotel area
+      - Nearest landmark
+      - Best route to hotel
+      - Directions to hotel
+      - City center hotel location
+      - Entrance to hotel
+      - Address for the hotel
+  - ask_hotel_contact:
+      - phone number
+      - email address
+      - contact information
+      - telephone number
+      - contact details
+      - direct line
+      - front desk
+      - helpdesk
+      - reception number
+      - management contact
+      - emergency contact
+      - customer service
+      - hotel support
+      - hotel email
+      - hotel phone
+  - policy_type:
+      - cancellation
+      - refund
+      - check-in
+      - check-out
+      - reservation
+      - deposit
+      - no-show
+      - meal inclusion
+      - non-refundable
+      - extended stay
+      - smoking
+      - pets
+      - parking
+      - lost and found
+      - damages
+      - room change
+      - age restrictions
+      - noise
+      - outside food
+      - privacy
+      - early breakfast
+      - wedding booking
+      - event booking
+      - Wi-Fi usage
+      - gym usage
+      - room cleanliness
+      - room decoration
+      - special arrangements
+      - extra guests
+  - payment_method:
+      - credit card
+      - debit card
+      - PayPal
+      - Apple Pay
+      - Google Pay
+      - bank transfer
+      - cryptocurrency
+      - prepaid card
+      - virtual credit card
+      - American Express
+      - Mastercard
+      - Visa
+      - international card
+      - checks
+      - mobile payment apps
+      - QR code
+      - corporate card
+      - gift cards
+      - contactless payments
+      - Discover cards
+      - foreign currency
+      - local currency
+      - Traveler's check
+  - payment_option:
+      - installment
+      - arrival
+      - deposit
+      - payment plan
+      - online payment
+      - advance
+      - check out
+      - online portal
+      - payment link
+      - third-party website
+  - discount_type:
+      - discount
+      - promotion
+      - offer
+      - deal
+      - special rate
+      - package discount
+      - holiday special
+      - weekend discount
+      - seasonal offer
+      - loyalty discount
+      - group discount
+      - corporate discount
+      - student discount
+      - senior citizen discount
+      - family discount
+      - first-time booking discount
+      - military discount
+      - referral discount
+      - membership discount
+      - anniversary special
+      - early bird discount
+      - last-minute deal
+      - off-peak season discount
+      - long-term stay discount
+      - extended stay discount
+      - business stay discount
+      - birthday discount
+      - festival discount
+      - child discount
+      - honeymoon special
+      - couple's discount
+      - bonus points
+      - promotional rate
+      - VIP offer
+      - holiday package discount
+  - checkin_time:
+      - late check-in
+      - midnight check-in
+      - after-hours check-in
+      - late arrival
+      - late registration
+      - night check-in
+      - evening arrival
+      - late arrival procedure
+      - late night arrival
+      - late check-in policy
+      - check-in after hours
+      - arrival after midnight
+      - late check-in fee
+      - time limit
+      - check-in time flexibility
+      - late-night check-in
+      - late arrivals
+      - after hours arrival
+      - 24-hour check-in
+      - special arrangement
+      - time window
+      - check-in desk
+  - issue:
+      - complaint
+      - problem
+      - grievance
+      - concern
+      - dissatisfaction
+      - bad service
+      - issue report
+      - report problem
+      - report dissatisfaction
+      - service complaint
+      - register issue
+      - express concern
+      - report bad experience
+      - raise concern
+      - file grievance
+      - complaint procedure
+      - lodging complaint
+# Entities:
+#  search_cabin(location...check_in),
+#  search_service(service),
+#  view_booking_status(status)
+#  book_cabin( cabin,num_people- date- duration - facility - location - pet - holiday)
+# leave_review(review, place, rating, service, stay, vacation, visit, check-in, check-out, cabin, room)
+# view_reviews(review, place, guest, stay, vacation)
+# edit_profile(  - contact_info- address- personal_info- profile_picture- username- name)
+# help(help_topic)
+# ask_hotel_address(ask_hotel_address)
+# ask_hotel_policies(policy_type)
+# faq_discount_offers(discount_type)
+# faq_late_checkin(checkin_time)
+# make_complaint(issue)
+entities:
+  - location
+  - price
+  - room_type
+  - amenity
+  - room_size
+  - occupancy
+  - check_in
+  - service
+  - status
+  - review
+  - place
+  - stay
+  - vacation
+  - guest
+  - contact_info
+  - address
+  - personal_info
+  - profile_picture
+  - username
+  - name
+  - ask_hotel_address
+  - ask_hotel_contact
+  - policy_type
+  - payment_method
+  - payment_option
+  - discount_type
+  - checkin_time
+  - issue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

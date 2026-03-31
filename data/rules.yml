@@ -1,0 +1,7 @@
+version: "3.1"
+rules:
+  - rule: Thank You
+    steps:
+      - intent: thank_you
+      - action: utter_welcome
+

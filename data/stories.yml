@@ -1,0 +1,218 @@
+version: "3.1"
+
+stories:
+  # Greeting and Initial Interactions
+  - story: Greet and Offer Help
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: help
+      - action: action_help
+
+  - story: Goodbye Interaction
+    steps:
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Thank You Interaction
+    steps:
+      - intent: thank_you
+      - action: utter_welcome
+
+
+  - story: Complete Cabin Booking
+    steps:
+      - intent: search_cabin
+      - action: action_search_cabin
+
+
+  # Service Search
+  - story: Search Hotel Services
+    steps:
+      - intent: search_service
+        entities:
+          - service
+      - action: action_search_service
+
+
+  # Booking Status
+  - story: View Booking Status
+    steps:
+      - intent: view_booking_status
+        entities:
+          - status
+      - action: action_view_booking_status
+
+  - story: View Reviews
+    steps:
+      - intent: view_reviews
+        entities:
+          - place
+      - action: action_view_reviews
+
+  # Profile Management
+  - story: Edit Profile
+    steps:
+      - intent: edit_profile
+        entities:
+          - contact_info
+          - address
+      - action: action_edit_profile
+
+  # Hotel Information Queries
+  - story: Ask Hotel Address
+    steps:
+      - intent: ask_hotel_address
+      - action: action_provide_hotel_address
+
+  - story: Ask Hotel Contact
+    steps:
+      - intent: ask_hotel_contact
+      - action: action_provide_hotel_contact
+
+  - story: Ask Hotel Facilities
+    steps:
+      - intent: ask_hotel_facilities
+      - action: action_list_hotel_facilities
+
+  - story: Check-in/Check-out Times
+    steps:
+      - intent: ask_checkin_checkout_time
+      - action: utter_checkin_checkout_times
+
+  - story: Hotel Policies
+    steps:
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type
+      - action: action_explain_hotel_policy
+
+  # FAQ and Discount Interactions
+  - story: Check Discount Offers
+    steps:
+      - intent: faq_discount_offers
+        entities:
+          - discount_type
+      - action: action_list_discounts
+
+  - story: Late Check-in Inquiry
+    steps:
+      - intent: faq_late_checkin
+        entities:
+          - checkin_time
+      - action: action_explain_late_checkin
+
+  # Complaint Handling
+  - story: Make a Complaint
+    steps:
+      - intent: make_complaint
+        entities:
+          - issue
+      - action: action_handle_complaint
+
+  # Payment and Method Queries
+  - story: Payment Method FAQ
+    steps:
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+
+  - story: Problematic Booking with Complaint Resolution
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: make_complaint
+        entities:
+          - issue: "complaint procedure"
+      - action: action_handle_complaint
+      - intent: view_booking_status
+        entities:
+          - status: "confirmed"
+      - action: action_view_booking_status
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "pets"
+      - action: action_explain_hotel_policy
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Group Booking with Special Event Requirements
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: ask_hotel_facilities
+      - action: action_list_hotel_facilities
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Request for policies on pets, cancellation, and refunds
+  - story: Policy Inquiry on Pets, Cancellation, and Refunds
+    steps:
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "pets"
+      - action: action_explain_hotel_policy
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "cancellation"
+      - action: action_explain_hotel_policy
+      - intent: ask_hotel_policies
+        entities:
+          - policy_type: "refund"
+      - action: action_explain_hotel_policy
+      - intent: goodbye
+      - action: utter_goodbye
+
+  # Handling feedback after a completed booking
+  - story: Completed Booking with Review
+    steps:
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: view_booking_status
+        entities:
+          - status: "completed"
+      - action: action_view_booking_status
+      - intent: view_reviews
+        entities:
+          - place: "hotel"
+      - action: action_view_reviews
+      - intent: make_complaint
+        entities:
+          - issue: "feedback"
+      - action: action_handle_complaint
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: Check-in Policy Inquiry and Payment Options
+    steps:
+      - intent: ask_checkin_checkout_time
+      - action: utter_checkin_checkout_times
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+      - intent: goodbye
+      - action: utter_goodbye
+
+
+  - story: Group Booking with Special Requirements
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: search_cabin
+      - action: action_search_cabin
+      - intent: search_service
+        entities:
+          - service: "conference room"
+      - action: action_search_service
+      - intent: faq_payment_methods
+      - action: utter_payment_methods
+      - intent: make_complaint
+        entities:
+          - issue: "special accommodation"
+      - action: action_handle_complaint
+      - intent: goodbye
+      - action: utter_goodbye
